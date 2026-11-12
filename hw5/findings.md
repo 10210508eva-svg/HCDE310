@@ -1,7 +1,7 @@
 # HW5 findings
 
 ## 1. Drawing: one search for "Monet"
-(photo here)
+![Search for Monet](search-for-monet.png)
 
 ## 2. Two questions about the code
 1. In the def result, what is try and except mean? What are the difference between them and if/elif
@@ -26,15 +26,15 @@ Question 1, it said " It is fall. In api.py, lines 7–8, the function uses the 
 Question 3, it said "In api.py, lines 8 and 12, the code limits the search results to the first 10 artworks using "limit": 10 and [:10]. They will only return 10 artwork even if api have more than 10 artwork"
 
 ## 5. My fix
-What was wrong: The code uses except Exception, which catches almost every error, including programming bugs. I want to fix it so it can catch specific error.
-What I changed:
-How I checked it works:
-Commit before: (hash)  Commit after: (hash)
+What was wrong: The code uses except Exception, which catches almost every error, including programming bugs. I want t change it to other type of except so it will show the code's error if our code have some problem.
+What I changed: In app.py line 20-25, I change  except function to make it not to catch alll the error.
+How I checked it works: I change the url to an invalid url in api.py and test it on our app. It will shows that "Unable to connect to the API. Please try again." in home page.
+Commit before: 0dd7122  Commit after: 26daf93
 
 ## 6. Can we ship it? (100–150 words)
-Yes or no, and why:
+Yes or no, and why: I don't think we should ship it. This AI-generated code only does some really basic things and still kind of isn't able to handle some errors or give clear results. It is also not ready to handle some missing information. I think we might need to add more things before we actually submit it. We do have some really basic information ready, so if that is all this website needs, then it is okay to send it out too. I personally think we should add some more features or make our code clearer before we ship it. I also think we should have some design in HTML. It looks super empty and doesn't look very user friendly right now. Maybe having some design before we ship it would also be good.
 
-One thing my HW4 does better:
-One thing the AI's app does better:
+One thing my HW4 does better: My hw4 can handle all type of error and this is not able to do it.
+One thing the AI's app does better: I think it do better in that it's code is easier and quicker to read because it is short.
 
 AI use goes in `ai_use.md` (the five points on the AI Use Card).
