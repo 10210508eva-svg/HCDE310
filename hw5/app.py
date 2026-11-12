@@ -1,4 +1,5 @@
 from flask import Flask, render_template, request
+import requests
 
 from api import get_artworks
 
@@ -17,8 +18,11 @@ def results():
         return render_template("home.html", message="No search term entered.")
     try:
         artworks = get_artworks(artist)
-    except Exception as e:
-        return render_template("home.html", message=f"Something broke the request: {e}")
+    except requests.exceptions.RequestException:
+        return render_template(
+        "home.html",
+        message="Unable to connect to the API. Please try again."
+    )
     return render_template("results.html", artist=artist, artworks=artworks)
 
 
