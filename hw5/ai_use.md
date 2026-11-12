@@ -347,3 +347,147 @@ You can put this in `findings.md` after verifying the results:
 | Does the app still search for artworks when the API URL is correct?            | Pass, if artwork results appear       |
 
 Important: The first test verifies that your app catches a connection-related error. It doesn't prove that every possible API or programming error is handled correctly.
+
+Q7 Sorry can you answer this two questions 1. In the def result, what is try and except mean? What are the difference between them and if/elif
+2. In home.html, <form action="/results" method="post">, what is method="post" mean. Do we need to use it all the time when we calling our app.
+
+A7 Of course! These are actually two really important concepts in Python and Flask. I'll explain them using your own code from HCDE 310.
+
+## 1. What do `try` and `except` mean? How are they different from `if/elif`?
+
+### A. `try` and `except` — Handling errors
+
+In your `app.py`, you have:
+
+```
+try:    artworks = get_artworks(artist)except Exception as e:    return render_template("home.html", message=f"Something broke the request: {e}")
+```
+
+`try` means: Python will attempt to run the code inside this block.
+
+`except` means: If an error occurs while running the `try` block, Python will jump to the `except` block instead of crashing.
+
+For example, imagine someone searches for "Monet."
+
+How your `try/except` works
+
+TRY
+
+`get_artworks("Monet")`
+
+Did an error occur?
+
+No error
+
+Continue to display the artworks
+
+Error occurs
+
+Run `except` and show an error message
+
+For example, if the Art Institute of Chicago API is unavailable, `get_artworks()` might raise a connection error. Your `except` block catches it and returns the home page with an error message.
+
+### B. `if/elif/else` — Checking conditions
+
+These are used when you want Python to make a decision based on a condition.
+
+```
+if artist == "":    print("Please enter an artist")elif artist == "Monet":    print("Searching for Monet")else:    print("Searching for another artist")
+```
+
+Python checks the conditions and runs the first matching branch.
+
+### What's the difference?
+
+|                  | `try/except`                              | `if/elif/else`                                |
+| ---------------- | ----------------------------------------- | --------------------------------------------- |
+| Purpose          | Handle errors                             | Make decisions                                |
+| When it runs     | When code succeeds or raises an exception | Based on whether conditions are true or false |
+| Example          | API connection fails                      | User enters an empty search                   |
+| Prevent crashes? | Can catch certain errors                  | Doesn't automatically catch exceptions        |
+
+In your app, you actually use both!
+
+```
+if not artist:    return render_template("home.html", message="No search term entered.")try:    artworks = get_artworks(artist)except Exception as e:    return render_template("home.html", message=f"Something broke: {e}")
+```
+
+The `if` checks whether the user entered something. The `try/except` handles errors that might happen when searching the API.
+
+One important detail: `except Exception` is very broad. Later, you can learn to catch specific errors, such as `requests.exceptions.RequestException`.
+
+## 2. What does `method="post"` mean in HTML?
+
+Your `home.html` has:
+
+```
+<form action="/results" method="post">
+```
+
+There are two important parts:
+
+- `action="/results"`: Tells the browser where to send the form data.
+- `method="post"`: Tells the browser how to send the data using an HTTP request.
+
+### GET vs. POST
+
+The two common methods for HTML forms are `GET` and `POST`.
+
+Example: Searching for Monet
+
+GET
+
+Search information appears in the URL
+
+/results?artist=Monet
+
+POST
+
+Search information is sent in the request body
+
+/results
+
+Request body: artist=Monet
+
+| GET                                | POST                                                 |
+| ---------------------------------- | ---------------------------------------------------- |
+| Common for searching and filtering | Common for submitting or changing data               |
+| Data appears in URL parameters     | Data is sent in request body                         |
+| Easy to bookmark or share results  | Results are not automatically represented in the URL |
+| Default HTML form method           | Must specify `method="post"`                         |
+
+Note that POST is not automatically secure or encrypted. HTTPS is what protects data in transit.
+
+### Do you always need to use POST?
+
+No! You can use either GET or POST depending on what your app does.
+
+For your artwork search app, GET would actually be a good choice, because you're only searching for information, not modifying anything.
+
+Your current Flask code supports both:
+
+```
+@app.route("/results", methods=["GET", "POST"])def results():    artist = (request.values.get("artist") or "").strip()
+```
+
+`request.values` can read parameters from both GET query strings and POST form data.
+
+So you could change your HTML to:
+
+```
+<form action="/results" method="get">
+```
+
+And your current Flask route would still work.
+
+### Quick knowledge check
+
+Your app searches for artworks without saving or changing any data. Which HTTP method is usually more appropriate?
+
+POST
+
+GET
+
+Both are required at the same time
+
+The two things to remember for HCDE 310: `if/elif` is for making decisions, while `try/except` is for handling errors. `GET` is generally for retrieving information, while `POST` is commonly for submitting data to be processed or changed.

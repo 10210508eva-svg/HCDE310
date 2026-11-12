@@ -21,9 +21,9 @@ What it got wrong: This way we did able to catch wrong but we can't know what ty
 
 Answers to my two questions, in my own words: 
 
-Question 1, it said " It is fall. In api.py, lines 7–8, the function uses the variable artist as the search term. Although the API's q parameter can search for other keywords,they didn't have the code for them." 
+Question 1, try means: Python will attempt to run the code inside this block. xcept means: If an error occurs while running the try block, Python will jump to the except block instead of crashing. It is different to else and if becuase they are not asking quesiton they are more for handling error and finding error. 
 
-Question 3, it said "In api.py, lines 8 and 12, the code limits the search results to the first 10 artworks using "limit": 10 and [:10]. They will only return 10 artwork even if api have more than 10 artwork"
+Question 2, method="post": Tells the browser how to send the data using an HTTP request. It said that we don't always need to use post and get for method part. Get will be easier becuase tou are getting infromtion instead of motifying anything. Get is usually use in searching and filtering, post usually use in submitting and changing data.
 
 ## 5. My fix
 What was wrong: The code uses except Exception, which catches almost every error, including programming bugs. I want t change it to other type of except so it will show the code's error if our code have some problem.
