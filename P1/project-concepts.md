@@ -2,7 +2,7 @@
 
 ## Concept 1: Sun Break Alert
 
-**Data we use / API:** Open-Meteo, Seattle Open Data: Picnic Sites
+**Data we use / API:** Open-Meteo, Seattle Open Data
 
 ### What is it
 It is a weather notification app that monitors hourly weather forecasts and notifies users when a short period of sunshine is coming. It provides user-specific sunshine hours and also recommends nearby parks and outdoor spaces where people can go and enjoy the sunshine.
