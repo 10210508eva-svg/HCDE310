@@ -28,7 +28,7 @@ I reviewed the AI-generated code and created four checks to test its functionali
 
 ## 5. Reflection
 
-I use ai to check a lot of thing this time, It is a really good tool and we finally don't have prompt for ai use now.
+I use ai to check a lot of thing this time. It is a good experience and I can understand most part of it now becuase we learn a lot of python these past weeks.
 
 ## 6. Full AI Chat Transcripts
 Q1 here is the api and app I have for my flask, can you "Review this Flask app for bugs, missing error handling, accessibility and security problems. For each one, point to the line."
