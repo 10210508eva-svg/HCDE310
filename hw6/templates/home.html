@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Where2Eat</title>
+</head>
+<body>
+  <h1>Where2Eat</h1>
+  <p>Can't decide where to eat? Make a group and share the link with your friends.</p>
+
+  {% if message %}
+    <p role="alert"><strong>{{ message }}</strong></p>
+  {% endif %}
+
+  <form action="/create" method="post">
+    <label for="group_name">Group name</label>
+    <input id="group_name" name="group_name" placeholder="Friday dinner">
+
+    <label for="neighborhood">Neighborhood in Seattle</label>
+    <input id="neighborhood" name="neighborhood" placeholder="University District">
+
+    <button type="submit">Create group</button>
+  </form>
+</body>
+</html>

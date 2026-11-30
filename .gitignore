@@ -7,3 +7,5 @@ venv/
 .vscode/
 .venv/
 .env
+HW6/groups.json
+_to_delete/
