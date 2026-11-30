@@ -39,6 +39,7 @@ def create():
         "neighborhood": location["name"],     # the clean name, e.g. "University District"
         "lat": location["lat"],
         "lon": location["lon"],
+        "status": "joining",  
         "restaurants": restaurants,
         "members": [],
     }
