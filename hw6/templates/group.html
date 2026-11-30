@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ group.name }} · Where2Eat</title>
+</head>
+<body>
+  <h1>{{ group.name }}</h1>
+  <p>Eating near <strong>{{ group.neighborhood }}</strong></p>
+
+  <h2>Share this link with your friends</h2>
+  <p><input aria-label="Group link" value="{{ request.url }}" readonly size="45"></p>
+
+  {% if message %}
+    <p role="alert"><strong>{{ message }}</strong></p>
+  {% endif %}
+
+  <h2>Who's in</h2>
+  {% if group.members %}
+    <ul>
+      {% for member in group.members %}
+        <li>{{ member.name }}: {{ member.cuisines | join(", ") }}</li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No one has joined yet. Be the first!</p>
+  {% endif %}
+
+  <h2>Join the group</h2>
+  <form action="/group/{{ group_id }}/join" method="post">
+    <p>
+      <label for="member_name">Your name</label>
+      <input id="member_name" name="member_name">
+    </p>
+    <fieldset>
+      <legend>What cuisines do you want? (pick any)</legend>
+      {% for c in cuisines %}
+        <label><input type="checkbox" name="cuisines" value="{{ c }}"> {{ c }}</label>
+      {% endfor %}
+    </fieldset>
+    <button type="submit">Join</button>
+  </form>
+</body>
+</html>
