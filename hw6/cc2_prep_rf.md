@@ -28,5 +28,35 @@ I add a status field to every new group. I will be helpful because we can know w
         "members": [],
     }
 ```
-
 I change the line in app.py line 37-44
+
+Commit link 
+https://github.com/10210508eva-svg/HCDE310/commit/9a77ae5539ab5b1fdcbe4c35be4f4d3aaf3b4689#diff-894f72678f5f0f950a0652de3cd7668fb246342214de9d22ab4e2a3e518503e2 ("HW6: create group, save to groups.json, group page, join")
+
+## Part 2: Looking back at HW5
+
+### One problem in the AI's app
+
+**How I'd spot it next time:**
+
+### Does our project have the same kind of problem?
+In the AI's HW5 app.py (line 20), the code used except Exception, which catches every error, not just "the API didn't answer". So when there was a bug in our own code, the app still showed "Unable to connect to the API". That message was wrong, and it hid the real bug from us. The app looked like it worked, but the error message was lying. I changed it to except requests.exceptions.RequestException, and tested it by putting a broken URL in api.py.
+
+**But we have the opposite version of the problem: places where we don't catch an error we
+should.**
+
+- Search the code for except Exception or a bare `except: ` and ask "what exact error am I expecting here?" If I can't name it, the except is too broad. 
+- Test two different failures: break the API (a wrong URL) and break my own code. If both show the same friendly message, the `except` is hiding bugs.
+
+### Does our project have the same kind of problem?
+Not really. In `places.py` and `restaurants.py`  we catch only `requests.RequestException`, the "the network/API failed" errors, so a typo in our own code still shows up as a real error instead of a fake "try again later" message.
+
+**But we have the opposite version of the problem: places where we don't catch an error we
+should.**
+- `places.py` line 41: `r.json()` is outside the `try`. If Nominatim answers with status 200 but
+  the text isn't JSON (like an error page), the app crashes instead of showing "We couldn't find...".
+  (In `restaurants.py` it's fine, because `r.json()` on line 21 is inside the `try`.)
+- `storage.py` line 15: an empty or broken `groups.json` crashes every page (I tested it: 500 error).
+
+So the lesson from HW5 goes both ways: catch the specific error you expect, and make sure every
+risky line (API calls, `.json()`, reading files) is actually inside the `try`.
