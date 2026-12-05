@@ -63,9 +63,15 @@ def find_nearby(lat, lon):
         r_lat = place.get("lat") or place.get("center", {}).get("lat")
         r_lon = place.get("lon") or place.get("center", {}).get("lon")
 
+        # the address comes in pieces, so join them; some restaurants don't have one
+        number = tags.get("addr:housenumber", "")
+        street = tags.get("addr:street", "")
+        address = f"{number} {street}".strip()
+
         restaurants.append({
             "id": place["id"],
             "name": name,
+            "address": address,
             "cuisines": tags["cuisine"].split(";"),   # "thai;vietnamese" -> ["thai", "vietnamese"]
             "distance": distance_m(lat, lon, r_lat, r_lon),
         })

@@ -1,0 +1,183 @@
+/* Where2Eat style: clean and soft, inspired by Timeful / When2meet */
+
+/* Font from Google Fonts (DM Sans). If it can't load, Arial is used. */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap");
+
+/* Colors we reuse (change them here and they change everywhere) */
+:root {
+  --green: #3f9a52;
+  --green-dark: #347f44;
+  --green-light: #e3f1e6;
+  --orange: #ee7a3b;        /* buttons */
+  --orange-dark: #d8662a;
+  --gray-bg: #f3f4f6;
+  --text: #222;
+  --muted: #666;
+}
+
+/* Whole page: light gray background */
+body {
+  font-family: "DM Sans", Arial, sans-serif;
+  background: var(--gray-bg);
+  color: var(--text);
+  margin: 0;
+  padding: 40px 16px;
+}
+
+/* The white card in the middle that holds everything */
+.card-page {
+  background: white;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 40px;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Small "Where2Eat" logo above the card */
+.logo {
+  display: block;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+.logo span { color: var(--green); }
+
+/* Home page big heading */
+.hero { text-align: center; }
+.hero h1 { font-size: 44px; font-weight: 500; margin: 0 0 8px; }
+.hero p { color: var(--muted); font-size: 18px; margin: 0 0 24px; }
+
+/* Group name on the left, buttons on the right */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.header h1 { font-size: 34px; font-weight: 500; margin: 0; }
+.muted { color: var(--muted); margin: 4px 0 0; }
+
+h2 { font-size: 20px; font-weight: 500; margin: 24px 0 12px; }
+label { display: block; margin-bottom: 6px; }
+
+/* Text boxes and dropdowns: gray fill, no border */
+input:not([type]), input[type="text"], select {
+  font-family: inherit;
+  font-size: 16px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  background: var(--gray-bg);
+  width: 100%;
+  max-width: 320px;
+  box-sizing: border-box;
+  margin-bottom: 16px;
+}
+
+/* Main button: solid orange (green is only for things you picked) */
+button, .button {
+  font-family: inherit;
+  font-size: 16px;
+  padding: 10px 22px;
+  background: var(--orange);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 16px;
+  box-shadow: 0 2px 6px rgba(238, 122, 59, 0.3);
+}
+button:hover { background: var(--orange-dark); }
+
+/* Second button: white with orange text (like "Copy link") */
+button.secondary {
+  background: white;
+  color: var(--orange);
+  box-shadow: 0 0 0 1px #ccc;
+}
+.header button.secondary { margin-top: 0; }
+button.secondary:hover { background: #fdf0e8; }
+
+/* Messages */
+.alert {
+  background: #fff4d6;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+/* Two columns side by side */
+.columns { display: flex; gap: 48px; flex-wrap: wrap; }
+.column { flex: 1; min-width: 260px; }
+
+fieldset { border: none; padding: 0; margin: 0; }
+legend { margin: 16px 0 8px; padding: 0; }
+
+/* Cuisine choices: light green pills, solid green when picked */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { margin: 0; }
+.chip input { position: absolute; opacity: 0; }   /* hide the real checkbox */
+.chip span {
+  display: inline-block;
+  padding: 8px 14px;
+  background: var(--green-light);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.chip input:checked + span { background: var(--green); color: white; }
+.chip input:focus-visible + span { outline: 2px solid var(--text); outline-offset: 2px; }
+
+/* List of people who joined */
+.people { list-style: none; padding: 0; margin: 0; }
+.people li { padding: 10px 0; border-bottom: 1px solid #eee; }
+.people small { color: var(--muted); }
+
+/* Restaurant choices in a grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+}
+.card { margin: 0; }
+.card input { position: absolute; opacity: 0; }   /* hide the real radio button */
+.card .box {
+  display: block;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  background: var(--green-light);
+  border-radius: 12px;
+  cursor: pointer;
+}
+.card input:checked + .box { background: var(--green); color: white; }
+.card input:checked + .box small { color: white; }
+.card input:focus-visible + .box { outline: 2px solid var(--text); outline-offset: 2px; }
+.box strong { font-size: 17px; font-weight: 500; }
+.box small { display: block; margin-top: 4px; color: var(--muted); }
+
+/* The winner box */
+.winner {
+  background: var(--green);
+  color: white;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+.winner h2 { font-size: 28px; margin: 0 0 8px; }
+.winner p { margin: 0; }
+
+/* Vote results list */
+.results { list-style: none; padding: 0; margin: 0; }
+.results li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.link { color: var(--green); }

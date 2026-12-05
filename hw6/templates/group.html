@@ -2,43 +2,143 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ group.name }} · Where2Eat</title>
+  <link rel="stylesheet" href="/static/style.css">
 </head>
-<body>
-  <h1>{{ group.name }}</h1>
-  <p>Eating near <strong>{{ group.neighborhood }}</strong></p>
+<body data-group-id="{{ group_id }}">
+  <a class="logo" href="/">Where<span>2</span>Eat</a>
 
-  <h2>Share this link with your friends</h2>
-  <p><input aria-label="Group link" value="{{ request.url }}" readonly size="45"></p>
+  <div class="card-page">
+  <div class="header">
+    <div>
+      <h1>{{ group.name }}</h1>
+      <p class="muted">Eating near {{ group.neighborhood }}</p>
+    </div>
+    <!-- Copy link button: copies this page's link so you can paste it in the group chat -->
+    <button type="button" class="secondary"
+      onclick="navigator.clipboard.writeText(location.href); this.textContent='Copied!'">Copy link</button>
+  </div>
 
   {% if message %}
-    <p role="alert"><strong>{{ message }}</strong></p>
+    <p class="alert" role="alert">{{ message }}</p>
   {% endif %}
 
-  <h2>Who's in</h2>
-  {% if group.members %}
-    <ul>
-      {% for member in group.members %}
-        <li>{{ member.name }}: {{ member.cuisines | join(", ") }}</li>
+  {% if status == "joining" %}
+    <!-- STAGE 1: friends join and pick cuisines -->
+    <p class="muted">Share link: <a class="link" href="{{ request.url }}">{{ request.url }}</a></p>
+
+    <div class="columns">
+      <!-- Left: you join -->
+      <div class="column">
+        <h2>Join the group</h2>
+        <form action="/group/{{ group_id }}/join" method="post">
+          <label for="member_name">Your name</label>
+          <input id="member_name" name="member_name">
+          <fieldset>
+            <legend>What cuisines do you want? (pick any)</legend>
+            <div class="chips">
+              {% for c in cuisines %}
+                <label class="chip">
+                  <input type="checkbox" name="cuisines" value="{{ c }}">
+                  <span>{{ c }}</span>
+                </label>
+              {% endfor %}
+            </div>
+          </fieldset>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+
+      <!-- Right: who is in -->
+      <div class="column">
+        <h2>Who's in ({{ group.members | length }})</h2>
+        {% if group.members %}
+          <ul class="people">
+            {% for member in group.members %}
+              <li><strong>{{ member.name }}</strong><br>
+                <small>{{ member.cuisines | join(", ") }}</small></li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p>No one has joined yet. Be the first!</p>
+        {% endif %}
+        <form action="/group/{{ group_id }}/start" method="post">
+          <button type="submit">Everyone's in, find restaurants</button>
+        </form>
+      </div>
+    </div>
+
+  {% elif status == "voting" %}
+    <!-- STAGE 2: vote on 5 restaurants from the top 3 cuisines -->
+    <p>Top cuisines: <strong>{{ group.top_cuisines | join(", ") }}</strong></p>
+    <p>{{ voted | length }} of {{ group.members | length }} voted
+      {% if voted %}({{ voted | join(", ") }}){% endif %}</p>
+
+    {% if group.options %}
+      <form action="/group/{{ group_id }}/vote" method="post">
+        {% if me %}
+          <!-- This phone joined as "me", so vote as that person -->
+          <p>Voting as <strong>{{ me }}</strong></p>
+          <input type="hidden" name="member_name" value="{{ me }}">
+        {% else %}
+          <!-- Joined from a different phone? Then pick your name -->
+          <label for="voter">I am</label>
+          <select id="voter" name="member_name">
+            {% for member in group.members %}
+              <option value="{{ member.name }}">{{ member.name }}</option>
+            {% endfor %}
+          </select>
+        {% endif %}
+        <fieldset>
+          <legend>Pick one restaurant</legend>
+          <div class="cards">
+            {% for r in group.options %}
+              <label class="card">
+                <input type="radio" name="restaurant_id" value="{{ r.id }}">
+                <span class="box">
+                  <strong>{{ r.name }}</strong>
+                  <small>{{ r.cuisines | join(", ") }} · {{ r.distance }} m away</small>
+                  {% if r.address %}<small>{{ r.address }}</small>{% endif %}
+                  <small>{{ counts.get(r.id, 0) }} vote(s)</small>
+                </span>
+              </label>
+            {% endfor %}
+          </div>
+        </fieldset>
+        <button type="submit">Vote</button>
+      </form>
+    {% else %}
+      <p>No restaurants match these cuisines. Try joining with other cuisines.</p>
+    {% endif %}
+
+    <form action="/group/{{ group_id }}/finish" method="post">
+      <button type="submit" class="secondary">Show the result now</button>
+    </form>
+
+  {% else %}
+    <!-- STAGE 3: the winner -->
+    {% if group.winner %}
+      <div class="winner">
+        <h2>You're going to {{ group.winner.name }}!</h2>
+        <p>{{ group.winner.cuisines | join(", ") }} · {{ group.winner.distance }} m away
+          {% if group.winner.address %}<br>{{ group.winner.address }}{% endif %}</p>
+      </div>
+    {% else %}
+      <h2>No winner yet</h2>
+    {% endif %}
+
+    <h2>All votes</h2>
+    <ul class="results">
+      {% for r in group.options %}
+        <li><span>{{ r.name }}</span><span>{{ counts.get(r.id, 0) }} vote(s)</span></li>
       {% endfor %}
     </ul>
-  {% else %}
-    <p>No one has joined yet. Be the first!</p>
+    <p><a class="link" href="/">Start a new group</a></p>
   {% endif %}
 
-  <h2>Join the group</h2>
-  <form action="/group/{{ group_id }}/join" method="post">
-    <p>
-      <label for="member_name">Your name</label>
-      <input id="member_name" name="member_name">
-    </p>
-    <fieldset>
-      <legend>What cuisines do you want? (pick any)</legend>
-      {% for c in cuisines %}
-        <label><input type="checkbox" name="cuisines" value="{{ c }}"> {{ c }}</label>
-      {% endfor %}
-    </fieldset>
-    <button type="submit">Join</button>
-  </form>
+  </div>
+
+  <script src="/static/poll.js"></script>
 </body>
 </html>

@@ -2,24 +2,32 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Where2Eat</title>
+  <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-  <h1>Where2Eat</h1>
-  <p>Can't decide where to eat? Make a group and share the link with your friends.</p>
+  <a class="logo" href="/">Where<span>2</span>Eat</a>
 
-  {% if message %}
-    <p role="alert"><strong>{{ message }}</strong></p>
-  {% endif %}
+  <div class="card-page">
+    <div class="hero">
+      <h1>Find a place to eat</h1>
+      <p>Make a group, share the link, and vote on where to go.</p>
+    </div>
 
-  <form action="/create" method="post">
-    <label for="group_name">Group name</label>
-    <input id="group_name" name="group_name" placeholder="Friday dinner">
+    {% if message %}
+      <p class="alert" role="alert">{{ message }}</p>
+    {% endif %}
 
-    <label for="neighborhood">Neighborhood in Seattle</label>
-    <input id="neighborhood" name="neighborhood" placeholder="University District">
+    <form action="/create" method="post" class="hero">
+      <label for="group_name">What's the group called?</label>
+      <input id="group_name" name="group_name" placeholder="Friday dinner">
 
-    <button type="submit">Create group</button>
-  </form>
+      <label for="neighborhood">Which Seattle neighborhood?</label>
+      <input id="neighborhood" name="neighborhood" placeholder="University District">
+
+      <div><button type="submit">Create group</button></div>
+    </form>
+  </div>
 </body>
 </html>
