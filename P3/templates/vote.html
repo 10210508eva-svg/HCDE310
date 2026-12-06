@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}Vote · {{ group.name }} · Where2Eat{% endblock %}
+{% block body_attrs %}data-group-id="{{ group_id }}"{% endblock %}
+{% block topbar_right %}<span class="pill">Code: {{ group_id }}</span>{% endblock %}
+
+{% block content %}
+<div class="medium">
+  <div class="section-head">
+    <p class="eyebrow">Top cuisines: {{ group.top_cuisines | join(", ") | title }}</p>
+    <h1>Pick a restaurant</h1>
+    <p class="muted">
+      {{ voted | length }} of {{ group.members | length }} voted{% if voted %}: {{ voted | join(", ") }}{% endif %}
+    </p>
+  </div>
+
+  {% if group.options %}
+    <form action="/group/{{ group_id }}/vote" method="post">
+      {% if me %}
+        <!-- This phone joined as "me", so vote as that person -->
+        <input type="hidden" name="member_name" value="{{ me }}">
+        <p class="muted">Voting as <strong>{{ me }}</strong>{% if my_vote %}. You already voted, but you can change it.{% endif %}</p>
+      {% else %}
+        <!-- Joined from a different phone? Then pick your name -->
+        <div class="card voter">
+          <label for="voter">I am</label>
+          <select id="voter" name="member_name" required>
+            <option value="">Choose your name</option>
+            {% for member in group.members %}
+              <option value="{{ member.name }}">{{ member.name }}</option>
+            {% endfor %}
+          </select>
+        </div>
+      {% endif %}
+
+      <fieldset>
+        <legend class="visually-hidden">Pick one restaurant</legend>
+        <div class="options">
+          {% for r in group.options %}
+            <label class="option">
+              <input type="radio" name="restaurant_id" value="{{ r.id }}" required
+                     {% if my_vote == r.id %}checked{% endif %}>
+              <span class="option-box">
+                <span class="option-main">
+                  <strong>{{ r.name }}</strong>
+                  <small>{{ r.cuisines | join(", ") | title }} · {{ r.distance }} m away</small>
+                  {% if r.address %}<small class="muted">{{ r.address }}</small>{% endif %}
+                </span>
+                <span class="votes">{{ counts.get(r.id, 0) }} <small>vote{% if counts.get(r.id, 0) != 1 %}s{% endif %}</small></span>
+              </span>
+            </label>
+          {% endfor %}
+        </div>
+      </fieldset>
+
+      <div class="actions">
+        <button type="submit" class="btn btn-primary btn-block">{% if my_vote %}Change my vote{% else %}Submit vote{% endif %}</button>
+      </div>
+    </form>
+  {% else %}
+    <p class="card">No restaurants nearby match these cuisines. Try making a new group with a different neighborhood.</p>
+  {% endif %}
+
+  <form action="/group/{{ group_id }}/finish" method="post" class="center">
+    <button type="submit" class="btn btn-ghost">Someone's not voting? Show the result now</button>
+  </form>
+</div>
+{% endblock %}
+
+{% block scripts %}<script src="{{ url_for('static', filename='poll.js') }}"></script>{% endblock %}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Where2Eat{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body {% block body_attrs %}{% endblock %}>
+  <main class="page">
+    <header class="topbar">
+      <a class="logo" href="/">where2eat<span>.</span></a>
+      {% block topbar_right %}{% endblock %}
+    </header>
+
+    {% if message %}
+      <p class="alert" role="alert">{{ message }}</p>
+    {% endif %}
+
+    {% block content %}{% endblock %}
+  </main>
+
+  {% block scripts %}{% endblock %}
+</body>
+</html>

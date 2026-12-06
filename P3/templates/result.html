@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Result · {{ group.name }} · Where2Eat{% endblock %}
+{% block topbar_right %}<span class="pill">Code: {{ group_id }}</span>{% endblock %}
+
+{% block content %}
+<div class="medium">
+  <div class="section-head">
+    <p class="eyebrow">{{ group.name }} · near {{ group.neighborhood }}</p>
+  </div>
+
+  <div class="result-grid">
+    <!-- Left: the winner -->
+    <div>
+      {% if group.winner %}
+        {% set w = group.winner %}
+        <section class="winner">
+          <p class="winner-label">Top vote</p>
+          <h1>You're going to {{ w.name }}!</h1>
+          <p>{{ w.cuisines | join(", ") | title }} · {{ w.distance }} m away</p>
+          {% if w.address %}<p class="winner-address">{{ w.address }}</p>{% endif %}
+          {% if w.lat %}
+            <a class="btn btn-light" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/dir/?api=1&destination={{ w.lat }},{{ w.lon }}">Get directions</a>
+          {% endif %}
+        </section>
+      {% else %}
+        <section class="card"><h1>No winner yet</h1><p class="muted">No one voted.</p></section>
+      {% endif %}
+      <a class="btn btn-primary btn-block" href="/">Start a new group</a>
+    </div>
+
+    <!-- Right: every option and its votes -->
+    <section class="card">
+      <h2>All votes</h2>
+      <ul class="results">
+        {% for r, count in ranked %}
+          <li class="{% if group.winner and r.id == group.winner.id %}is-winner{% endif %}">
+            <span><strong>{{ r.name }}</strong><br><small class="muted">{{ r.cuisines | join(", ") | title }}</small></span>
+            <span class="votes">{{ count }} <small>vote{% if count != 1 %}s{% endif %}</small></span>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  </div>
+</div>
+{% endblock %}

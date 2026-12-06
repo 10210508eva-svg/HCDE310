@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Share {{ group.name }} · Where2Eat{% endblock %}
+
+{% block content %}
+<div class="narrow">
+  <div class="section-head">
+    <p class="eyebrow">Group created · near {{ group.neighborhood }}</p>
+    <h1>{{ group.name }}</h1>
+    <p class="muted">We found {{ group.restaurants | length }} restaurants nearby. Send this link to your group chat so everyone can join.</p>
+  </div>
+
+  <div class="card">
+    <label for="share-link">Share link</label>
+    <div class="copy-row">
+      <input id="share-link" value="{{ link }}" readonly>
+      <button type="button" class="btn btn-dark" id="copy-button">Copy</button>
+    </div>
+    <p class="copied" id="copied" role="status" hidden>Link copied!</p>
+
+    <p class="code-line">Or share the code: <strong class="code">{{ group_id }}</strong></p>
+  </div>
+
+  <a class="btn btn-primary btn-block" href="/group/{{ group_id }}">Join the group myself &rarr;</a>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  // Copy button: copies the link so you can paste it in the group chat
+  document.getElementById("copy-button").addEventListener("click", function () {
+    const input = document.getElementById("share-link");
+    input.select();
+    // navigator.clipboard only works on https or localhost; fall back to the older way
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(input.value);
+    } else {
+      document.execCommand("copy");
+    }
+    this.textContent = "Copied";
+    document.getElementById("copied").hidden = false;
+  });
+</script>
+{% endblock %}

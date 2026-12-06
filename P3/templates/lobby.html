@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}{{ group.name }} · Where2Eat{% endblock %}
+{% block body_attrs %}data-group-id="{{ group_id }}"{% endblock %}
+{% block topbar_right %}<span class="pill">Code: {{ group_id }}</span>{% endblock %}
+
+{% block content %}
+<div class="medium">
+  <div class="section-head">
+    <p class="eyebrow">Eating near {{ group.neighborhood }}</p>
+    <h1>{{ group.name }}</h1>
+    <p class="muted">You're in, {{ me }}! This page updates by itself when friends join.</p>
+  </div>
+
+  <div class="columns">
+    <section class="card">
+      <h2>Who's in <span class="count">{{ group.members | length }}</span></h2>
+      <ul class="people">
+        {% for member in group.members %}
+          <li>
+            <span class="avatar" aria-hidden="true">{{ member.name[0] | upper }}</span>
+            <span>
+              <strong>{{ member.name }}</strong>{% if member.name == me %} <span class="muted">(you)</span>{% endif %}<br>
+              <small class="muted">{{ member.cuisines | join(", ") | title }}</small>
+            </span>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Cuisines picked</h2>
+      <ul class="bars">
+        {% for cuisine, count in picks %}
+          <li>
+            <span class="bar-label">{{ cuisine | title }}</span>
+            <span class="bar"><span style="width: {{ (count / group.members | length * 100) | round }}%"></span></span>
+            <span class="bar-count">{{ count }}</span>
+          </li>
+        {% endfor %}
+      </ul>
+      <p class="hint">We'll use the top 3 to find 5 restaurants to vote on.</p>
+    </section>
+  </div>
+
+  <div class="actions">
+    <form action="/group/{{ group_id }}/start" method="post">
+      <button type="submit" class="btn btn-primary btn-block">Everyone's in, find restaurants</button>
+    </form>
+
+    <details class="card share-more">
+      <summary>Invite more friends</summary>
+      <div class="copy-row">
+        <label for="share-link" class="visually-hidden">Share link</label>
+        <input id="share-link" value="{{ link }}" readonly>
+        <button type="button" class="btn btn-dark" id="copy-button">Copy</button>
+      </div>
+    </details>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  document.getElementById("copy-button").addEventListener("click", function () {
+    const input = document.getElementById("share-link");
+    input.select();
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(input.value);
+    } else {
+      document.execCommand("copy");
+    }
+    this.textContent = "Copied!";
+  });
+</script>
+<script src="{{ url_for('static', filename='poll.js') }}"></script>
+{% endblock %}

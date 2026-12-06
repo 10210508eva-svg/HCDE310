@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Join with a code · Where2Eat{% endblock %}
+
+{% block content %}
+<div class="narrow">
+  <div class="section-head">
+    <h1>Join your group</h1>
+    <p class="muted">Ask the person who made the group for the 6-character code.</p>
+  </div>
+
+  <form action="/join" method="get" class="card">
+    <label for="code">Group code</label>
+    <input id="code" name="code" class="code-input" placeholder="k7f2a9" maxlength="6"
+           autocomplete="off" autocapitalize="off" value="{{ code or '' }}" required>
+    <button type="submit" class="btn btn-primary btn-block">Join group</button>
+  </form>
+
+  <p class="center muted">Want to start your own? <a class="link" href="/">Make a group</a></p>
+</div>
+{% endblock %}
