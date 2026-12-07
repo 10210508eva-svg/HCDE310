@@ -182,3 +182,7 @@ We planned the flow, the design and every decision ourselves, and most of the co
 
 ## Demo video
 <video src="demo.mp4" controls width="100%"></video>
+
+
+https://github.com/user-attachments/assets/427f4a2e-9194-44c8-8d4b-7e7d9ba836bd
+
