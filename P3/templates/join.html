@@ -6,7 +6,7 @@
 {% block content %}
 <div class="narrow">
   <div class="section-head">
-    <p class="eyebrow">Eating near {{ group.neighborhood }}</p>
+    {% include "place.html" %}
     <h1>{{ group.name }}</h1>
     {% if group.members %}
       <p class="muted">{{ group.members | length }} already in:

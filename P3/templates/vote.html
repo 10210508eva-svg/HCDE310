@@ -6,8 +6,9 @@
 {% block content %}
 <div class="medium">
   <div class="section-head">
-    <p class="eyebrow">Top cuisines: {{ group.top_cuisines | join(", ") | title }}</p>
+    {% include "place.html" %}
     <h1>Pick a restaurant</h1>
+    <p class="muted">Your group's top cuisines: {{ group.top_cuisines | join(", ") | title }}</p>
     <p class="muted">
       {{ voted | length }} of {{ group.members | length }} voted{% if voted %}: {{ voted | join(", ") }}{% endif %}
     </p>

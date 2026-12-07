@@ -33,8 +33,7 @@
     </svg>
 
     <div class="hero-text">
-      <h1>Good food.<br>Better company.</h1>
-      <p class="muted">Less debating, more eating.</p>
+      <h1>Stop debating,<br>start eating.</h1>
     </div>
   </div>
 
@@ -49,9 +48,45 @@
       <div class="input-icon">
         <!-- map pin icon -->
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="#C9503C" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="#C9503C" stroke-width="2"/></svg>
-        <input id="neighborhood" name="neighborhood" placeholder="University District, Seattle"
-               value="{{ neighborhood or '' }}" maxlength="60" required>
+        <input id="neighborhood" name="neighborhood" placeholder="Start typing, e.g. University District"
+               value="{{ neighborhood or '' }}" maxlength="60" required list="neighborhoods" autocomplete="off">
       </div>
+      <!-- Suggestions that show up while typing (built into HTML, no JavaScript).
+           People can still type something that isn't on the list. -->
+      <datalist id="neighborhoods">
+          <option value="Ballard">
+          <option value="Beacon Hill">
+          <option value="Belltown">
+          <option value="Capitol Hill">
+          <option value="Central District">
+          <option value="Chinatown-International District">
+          <option value="Columbia City">
+          <option value="Downtown">
+          <option value="Eastlake">
+          <option value="First Hill">
+          <option value="Fremont">
+          <option value="Georgetown">
+          <option value="Green Lake">
+          <option value="Greenwood">
+          <option value="Interbay">
+          <option value="Lake City">
+          <option value="Laurelhurst">
+          <option value="Madison Park">
+          <option value="Magnolia">
+          <option value="Montlake">
+          <option value="Northgate">
+          <option value="Phinney Ridge">
+          <option value="Pioneer Square">
+          <option value="Queen Anne">
+          <option value="Rainier Beach">
+          <option value="Ravenna">
+          <option value="Roosevelt">
+          <option value="South Lake Union">
+          <option value="University District">
+          <option value="Wallingford">
+          <option value="Wedgwood">
+          <option value="West Seattle">
+      </datalist>
       <p class="hint">Any Seattle neighborhood. We'll find restaurants within a 5-minute walk.</p>
 
       <button type="submit" class="btn btn-primary btn-block" id="create-button">Let's eat!</button>

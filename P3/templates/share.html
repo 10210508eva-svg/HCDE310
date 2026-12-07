@@ -4,7 +4,7 @@
 {% block content %}
 <div class="narrow">
   <div class="section-head">
-    <p class="eyebrow">Group created · near {{ group.neighborhood }}</p>
+    {% include "place.html" %}
     <h1>{{ group.name }}</h1>
     <p class="muted">We found {{ group.restaurants | length }} restaurants nearby. Send this link to your group chat so everyone can join.</p>
   </div>

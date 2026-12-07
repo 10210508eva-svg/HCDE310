@@ -69,9 +69,13 @@ def create():
 
     # API 1: Nominatim turns the neighborhood into a location
     location = find_location(neighborhood)
-    if location is None:
+    if location is None:                  # Nominatim didn't answer
         return render_template("home.html",
-                               message=f"We couldn't find '{neighborhood}' in Seattle. Check the spelling.",
+                               message="Couldn't reach the map search right now. Try again in a minute.",
+                               group_name=group_name, neighborhood=neighborhood)
+    if location == {}:                    # Nominatim answered, but found nothing
+        return render_template("home.html",
+                               message=f"We couldn't find '{neighborhood}' in Seattle. Pick a neighborhood from the list.",
                                group_name=group_name, neighborhood=neighborhood)
 
     # API 2: Overpass finds the restaurants near that location

@@ -35,7 +35,9 @@ def clean_input(neighborhood):
 
 def find_location(neighborhood):
     """Takes a neighborhood like "University District".
-    Returns {"name", "lat", "lon"}, or None if it isn't found or Nominatim fails."""
+    Returns {"name", "lat", "lon"},
+    {} (an empty dictionary) if Nominatim found nothing,
+    or None if Nominatim failed (down, busy, or blocked)."""
     search = clean_input(neighborhood)
 
     # Ask Nominatim, always inside Seattle (so "Capitol Hill" doesn't find Washington, DC)
@@ -54,9 +56,9 @@ def find_location(neighborhood):
         print("Nominatim error: no answer, or the answer wasn't JSON")
         return None
 
-    # Nothing found
+    # Nothing found: the spelling is probably wrong
     if len(results) == 0:
-        return None
+        return {}
 
     # Keep only what we need
     place = results[0]

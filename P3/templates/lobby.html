@@ -6,7 +6,7 @@
 {% block content %}
 <div class="medium">
   <div class="section-head">
-    <p class="eyebrow">Eating near {{ group.neighborhood }}</p>
+    {% include "place.html" %}
     <h1>{{ group.name }}</h1>
     <p class="muted">You're in, {{ me }}! This page updates by itself when friends join.</p>
   </div>

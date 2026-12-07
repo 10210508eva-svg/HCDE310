@@ -39,9 +39,15 @@ def test_empty_form_shows_message(monkeypatch, tmp_path):
 
 
 def test_neighborhood_not_found(monkeypatch, tmp_path):
-    client = make_client(monkeypatch, tmp_path, location=None)
+    client = make_client(monkeypatch, tmp_path, location={})
     page = client.post("/create", data={"group_name": "Test", "neighborhood": "Asdfgh"})
     assert b"find &#39;Asdfgh&#39; in Seattle" in page.data
+
+
+def test_nominatim_down_shows_message(monkeypatch, tmp_path):
+    client = make_client(monkeypatch, tmp_path, location=None)
+    page = client.post("/create", data={"group_name": "Test", "neighborhood": "University District"})
+    assert b"reach the map search right now" in page.data
 
 
 def test_overpass_down_shows_message(monkeypatch, tmp_path):
