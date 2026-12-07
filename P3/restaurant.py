@@ -30,11 +30,12 @@ SAME_AS = {
 }
 
 
-def ask_overpass(query):
-    """Sends the query to each server until one answers. Returns the JSON, or None if all fail."""
+def ask_overpass(query, wait=WAIT):
+    """Sends the query to each server until one answers. Returns the JSON, or None if all fail.
+    wait: how many seconds to wait for each server."""
     for server in SERVERS:
         try:
-            r = requests.post(server, data={"data": query}, headers=HEADERS, timeout=WAIT)
+            r = requests.post(server, data={"data": query}, headers=HEADERS, timeout=wait)
             if r.status_code == 200:
                 return r.json()
             print("Overpass error from", server, ":", r.status_code)
@@ -81,9 +82,32 @@ def find_nearby(lat, lon):
     data = ask_overpass(query)
     if data is None:
         return None
+    return make_restaurants(data.get("elements", []), lat, lon)
 
+
+def find_all_in_seattle():
+    """Asks Overpass ONCE for every restaurant in Seattle (used by check_neighborhoods.py).
+    Returns the raw list of places, or None if Overpass fails. Can take a minute or two."""
+    south, west, north, east = 47.49, -122.44, 47.74, -122.23     # a box around Seattle
+    query = f"""
+    [out:json][timeout:180];
+    (
+      node["amenity"="restaurant"]["cuisine"]({south},{west},{north},{east});
+      way["amenity"="restaurant"]["cuisine"]({south},{west},{north},{east});
+    );
+    out center;
+    """
+    data = ask_overpass(query, wait=200)
+    if data is None:
+        return None
+    return data.get("elements", [])
+
+
+def make_restaurants(places, lat, lon):
+    """Takes the places Overpass sent back and a location.
+    Returns the 20 nearest restaurants within 500 m, closest first (or an empty list)."""
     restaurants = []
-    for place in data.get("elements", []):
+    for place in places:
         tags = place.get("tags", {})
         name = tags.get("name")
         if not name:                          # skip places with no name
@@ -104,6 +128,10 @@ def find_nearby(lat, lon):
         street = tags.get("addr:street", "")
         address = f"{number} {street}".strip()
 
+        distance = distance_m(lat, lon, r_lat, r_lon)
+        if distance > RADIUS:                 # too far (matters when we asked for all of Seattle)
+            continue
+
         restaurants.append({
             "id": place["id"],
             "name": name,
@@ -111,7 +139,7 @@ def find_nearby(lat, lon):
             "cuisines": cuisines,
             "lat": r_lat,
             "lon": r_lon,
-            "distance": distance_m(lat, lon, r_lat, r_lon),
+            "distance": distance,
         })
 
     restaurants.sort(key=by_distance)         # closest first

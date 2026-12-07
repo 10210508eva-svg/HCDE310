@@ -1,0 +1,3665 @@
+{
+  "Greenwood": [
+    {
+      "id": 4840570370,
+      "name": "Kalia Indian Cuisine",
+      "address": "8518 Greenwood Avenue North",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.690934,
+      "lon": -122.3551223,
+      "distance": 19
+    },
+    {
+      "id": 4840570417,
+      "name": "Laem Buri",
+      "address": "8530 Greenwood Avenue North",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.691134,
+      "lon": -122.355096,
+      "distance": 24
+    },
+    {
+      "id": 4840570404,
+      "name": "La Conasupo",
+      "address": "8532 Greenwood Avenue North",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6911757,
+      "lon": -122.3550997,
+      "distance": 27
+    },
+    {
+      "id": 4840570413,
+      "name": "Gainsbourg",
+      "address": "8550 Greenwood Avenue North",
+      "cuisines": [
+        "french"
+      ],
+      "lat": 47.6913907,
+      "lon": -122.3551052,
+      "distance": 49
+    },
+    {
+      "id": 1735549633,
+      "name": "Razzi's Pizzeria",
+      "address": "8523 Greenwood Avenue North",
+      "cuisines": [
+        "pizza",
+        "italian"
+      ],
+      "lat": 47.6911513,
+      "lon": -122.355518,
+      "distance": 51
+    },
+    {
+      "id": 4840570387,
+      "name": "Abuelita's Kitchen",
+      "address": "8552 Greenwood Avenue North",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6914777,
+      "lon": -122.355109,
+      "distance": 58
+    },
+    {
+      "id": 2128611900,
+      "name": "Hummus Caf\u00e9",
+      "address": "8420 Greenwood Avenue North",
+      "cuisines": [
+        "mediterranean",
+        "egyptian"
+      ],
+      "lat": 47.6904693,
+      "lon": -122.355089,
+      "distance": 59
+    },
+    {
+      "id": 2420103515,
+      "name": "Gordito's Healthy Mexican Food",
+      "address": "213 North 85th Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6904868,
+      "lon": -122.355918,
+      "distance": 95
+    },
+    {
+      "id": 2420103524,
+      "name": "Pizzeria La Rocca",
+      "address": "8404 Greenwood Avenue North",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6901039,
+      "lon": -122.355105,
+      "distance": 99
+    },
+    {
+      "id": 12669123512,
+      "name": "Mr. Gyros",
+      "address": "8535 Phinney Avenue North",
+      "cuisines": [
+        "mediterranean"
+      ],
+      "lat": 47.6917775,
+      "lon": -122.3541397,
+      "distance": 104
+    },
+    {
+      "id": 2420103644,
+      "name": "Baranof",
+      "address": "8549 Greenwood Avenue North",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6918029,
+      "lon": -122.3555689,
+      "distance": 105
+    },
+    {
+      "id": 4840570422,
+      "name": "Green Tree",
+      "address": "8576 Greenwood Avenue North",
+      "cuisines": [
+        "vietnamese",
+        "chinese"
+      ],
+      "lat": 47.6921308,
+      "lon": -122.3551025,
+      "distance": 129
+    },
+    {
+      "id": 55197409,
+      "name": "North Star Diner",
+      "address": "8580 Greenwood Avenue North",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6922669,
+      "lon": -122.355009,
+      "distance": 143
+    },
+    {
+      "id": 2285097131,
+      "name": "Ray's Rice And Noodle Bar",
+      "address": "8317 Greenwood Avenue North",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6896828,
+      "lon": -122.3555082,
+      "distance": 152
+    },
+    {
+      "id": 973963661,
+      "name": "Magic Masala",
+      "address": "101 North 85th Street",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6904007,
+      "lon": -122.357756,
+      "distance": 225
+    },
+    {
+      "id": 219346787,
+      "name": "Valhalla Sandwiches",
+      "address": "8202 Greenwood Avenue North",
+      "cuisines": [
+        "sandwich"
+      ],
+      "lat": 47.68858,
+      "lon": -122.355042,
+      "distance": 267
+    },
+    {
+      "id": 773404726,
+      "name": "Taqueria Tequila",
+      "address": "301 Northwest 85th Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6903392,
+      "lon": -122.3608285,
+      "distance": 450
+    },
+    {
+      "id": 773404723,
+      "name": "Italio",
+      "address": "305 Northwest 85th Street",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6903568,
+      "lon": -122.361061,
+      "distance": 467
+    }
+  ],
+  "Lake City": [
+    {
+      "id": 2462270122,
+      "name": "Thai One On",
+      "address": "12343 Lake City Way Northeast",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.7186757,
+      "lon": -122.29588,
+      "distance": 61
+    },
+    {
+      "id": 2152901650,
+      "name": "2C Thai",
+      "address": "12506 Lake City Way Northeast",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.7195575,
+      "lon": -122.294775,
+      "distance": 69
+    },
+    {
+      "id": 85687932,
+      "name": "Jalisco",
+      "address": "12336 31st Avenue Northeast",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.718505,
+      "lon": -122.2948859,
+      "distance": 86
+    },
+    {
+      "id": 1627742116,
+      "name": "Beyond The Bowl",
+      "address": "12518 Lake City Way Northeast",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.7197764,
+      "lon": -122.2946574,
+      "distance": 92
+    },
+    {
+      "id": 2152901654,
+      "name": "Pho An",
+      "address": "12526 Lake City Way Northeast",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.7200437,
+      "lon": -122.2944944,
+      "distance": 123
+    },
+    {
+      "id": 2462337963,
+      "name": "The Breakfast Club",
+      "address": "12306 Lake City Way Northeast",
+      "cuisines": [
+        "breakfast"
+      ],
+      "lat": 47.7177483,
+      "lon": -122.2957943,
+      "distance": 159
+    },
+    {
+      "id": 2462338175,
+      "name": "Shawarma Man",
+      "address": "12716 Lake City Way Northeast",
+      "cuisines": [
+        "arab",
+        "greek"
+      ],
+      "lat": 47.7216637,
+      "lon": -122.29355,
+      "distance": 313
+    }
+  ],
+  "Madison Park": [
+    {
+      "id": 10718074368,
+      "name": "Sushi Suzuki",
+      "address": "4116.5 East Madison Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6354004,
+      "lon": -122.2791656,
+      "distance": 97
+    },
+    {
+      "id": 2329620086,
+      "name": "Bamboo Thai Cuisine",
+      "address": "1841 42nd Avenue East",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6358478,
+      "lon": -122.2786721,
+      "distance": 114
+    },
+    {
+      "id": 2329620362,
+      "name": "Madison Kitchen",
+      "address": "4122 East Madison Street",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.635405,
+      "lon": -122.278868,
+      "distance": 115
+    },
+    {
+      "id": 1726074744,
+      "name": "How To Cook A Wolf - Madison Park",
+      "address": "4200 East Madison Street",
+      "cuisines": [
+        "regional"
+      ],
+      "lat": 47.6358827,
+      "lon": -122.2782742,
+      "distance": 144
+    },
+    {
+      "id": 2328962125,
+      "name": "Cactus - Madison Park",
+      "address": "4220 East Madison Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6361701,
+      "lon": -122.2777312,
+      "distance": 186
+    },
+    {
+      "id": 2328962129,
+      "name": "The Independent",
+      "address": "4235 East Madison Street",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.636046,
+      "lon": -122.2773323,
+      "distance": 215
+    },
+    {
+      "id": 2329620310,
+      "name": "Hanok",
+      "address": "4021 East Madison Street",
+      "cuisines": [
+        "asian",
+        "korean"
+      ],
+      "lat": 47.6339546,
+      "lon": -122.2803944,
+      "distance": 220
+    }
+  ],
+  "Phinney Ridge": [
+    {
+      "id": 2022432918,
+      "name": "Ada\u2019s Restaurant & Bar",
+      "address": "5910 Phinney Avenue North",
+      "cuisines": [
+        "turkish",
+        "american"
+      ],
+      "lat": 47.6721718,
+      "lon": -122.3541824,
+      "distance": 12
+    },
+    {
+      "id": 2462448867,
+      "name": "Kipos",
+      "address": "5914 Phinney Avenue North",
+      "cuisines": [
+        "greek"
+      ],
+      "lat": 47.6722132,
+      "lon": -122.3541849,
+      "distance": 15
+    },
+    {
+      "id": 1887138378,
+      "name": "Windy City Pie",
+      "address": "5918 Phinney Avenue North",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.672328,
+      "lon": -122.3541759,
+      "distance": 24
+    },
+    {
+      "id": 2462448933,
+      "name": "Chef Liao",
+      "address": "6012 Phinney Avenue North",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.6729217,
+      "lon": -122.3541709,
+      "distance": 88
+    },
+    {
+      "id": 222417743,
+      "name": "Modern Japanese",
+      "address": "6108 Phinney Avenue North",
+      "cuisines": [
+        "japanese",
+        "bakery"
+      ],
+      "lat": 47.6734974,
+      "lon": -122.3541407,
+      "distance": 152
+    },
+    {
+      "id": 2462448956,
+      "name": "Roy",
+      "address": "6114 Phinney Avenue North",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6736166,
+      "lon": -122.3541714,
+      "distance": 165
+    },
+    {
+      "id": 2462449006,
+      "name": "Arigato",
+      "address": "6412 Phinney Avenue North",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6758576,
+      "lon": -122.3541436,
+      "distance": 414
+    }
+  ],
+  "Beacon Hill": [
+    {
+      "id": 5782063557,
+      "name": "Homer",
+      "address": "3013 Beacon Avenue South",
+      "cuisines": [
+        "mediterranean"
+      ],
+      "lat": 47.5766219,
+      "lon": -122.3100052,
+      "distance": 107
+    },
+    {
+      "id": 9951727017,
+      "name": "Oak",
+      "address": "3019 Beacon Avenue South",
+      "cuisines": [
+        "american",
+        "burger"
+      ],
+      "lat": 47.5764343,
+      "lon": -122.309914,
+      "distance": 128
+    },
+    {
+      "id": 3404835497,
+      "name": "Niko's Gyros",
+      "address": "1636 South McClellan Street",
+      "cuisines": [
+        "italian",
+        "greek"
+      ],
+      "lat": 47.5787592,
+      "lon": -122.3111519,
+      "distance": 158
+    },
+    {
+      "id": 9133563472,
+      "name": "Milk Drunk",
+      "address": "2805 Beacon Avenue South",
+      "cuisines": [
+        "fried chicken",
+        "ice cream",
+        "american"
+      ],
+      "lat": 47.5784372,
+      "lon": -122.3116668,
+      "distance": 159
+    },
+    {
+      "id": 12019060887,
+      "name": "Baja Bistro",
+      "address": "",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.578787,
+      "lon": -122.3115072,
+      "distance": 177
+    },
+    {
+      "id": 12019060888,
+      "name": "CheBogz",
+      "address": "",
+      "cuisines": [
+        "filipino"
+      ],
+      "lat": 47.5789622,
+      "lon": -122.3116326,
+      "distance": 198
+    },
+    {
+      "id": 10989796004,
+      "name": "LoxSmith Bagels",
+      "address": "",
+      "cuisines": [
+        "bagel"
+      ],
+      "lat": 47.5792929,
+      "lon": -122.3110972,
+      "distance": 208
+    },
+    {
+      "id": 5425994295,
+      "name": "Tacos Chukis",
+      "address": "1608 South Lander Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.5795632,
+      "lon": -122.3115269,
+      "distance": 249
+    },
+    {
+      "id": 228721684,
+      "name": "Cloud Cafe",
+      "address": "2552 Beacon Avenue South",
+      "cuisines": [
+        "soup",
+        "vietnamese"
+      ],
+      "lat": 47.5797631,
+      "lon": -122.3123455,
+      "distance": 301
+    },
+    {
+      "id": 228721662,
+      "name": "Musang",
+      "address": "2524 Beacon Avenue South",
+      "cuisines": [
+        "filipino"
+      ],
+      "lat": 47.5803691,
+      "lon": -122.3127557,
+      "distance": 373
+    },
+    {
+      "id": 3404835495,
+      "name": "Golden Daisy",
+      "address": "2518 Beacon Avenue South",
+      "cuisines": [
+        "chinese",
+        "tapas"
+      ],
+      "lat": 47.5805139,
+      "lon": -122.3131255,
+      "distance": 402
+    },
+    {
+      "id": 3008802267,
+      "name": "Hiroshi's",
+      "address": "2521 15th Avenue South",
+      "cuisines": [
+        "poke"
+      ],
+      "lat": 47.5804338,
+      "lon": -122.3136133,
+      "distance": 418
+    },
+    {
+      "id": 9907681170,
+      "name": "Carnitas Michoacan Carniceria & Taqueria",
+      "address": "",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.5807702,
+      "lon": -122.3132408,
+      "distance": 430
+    }
+  ],
+  "Belltown": [
+    {
+      "id": 2327716487,
+      "name": "La Fontana",
+      "address": "120 Blanchard Street",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6131456,
+      "lon": -122.3447495,
+      "distance": 47
+    },
+    {
+      "id": 2327716581,
+      "name": "Umi Sake House",
+      "address": "2230 1st Avenue",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.613295,
+      "lon": -122.346055,
+      "distance": 52
+    },
+    {
+      "id": 2320223442,
+      "name": "Ohana Belltown",
+      "address": "2207 1st Avenue",
+      "cuisines": [
+        "japanese",
+        "asian",
+        "hawaiian"
+      ],
+      "lat": 47.6126767,
+      "lon": -122.3456842,
+      "distance": 66
+    },
+    {
+      "id": 2327716600,
+      "name": "Kedai Mekan",
+      "address": "2234 1st Avenue",
+      "cuisines": [
+        "malaysian"
+      ],
+      "lat": 47.6134058,
+      "lon": -122.3462025,
+      "distance": 66
+    },
+    {
+      "id": 2327716510,
+      "name": "Villa Escondida",
+      "address": "2203 1st Avenue",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6126388,
+      "lon": -122.3456185,
+      "distance": 69
+    },
+    {
+      "id": 2327663056,
+      "name": "Al Basha",
+      "address": "2302 1st Avenue",
+      "cuisines": [
+        "mediterranean",
+        "gyros"
+      ],
+      "lat": 47.6136323,
+      "lon": -122.346621,
+      "distance": 104
+    },
+    {
+      "id": 5067774421,
+      "name": "Wasabi",
+      "address": "2309 2nd Avenue",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6140837,
+      "lon": -122.3462577,
+      "distance": 116
+    },
+    {
+      "id": 2327663064,
+      "name": "The Grill from Ipanema",
+      "address": "2313 1st Avenue",
+      "cuisines": [
+        "brazilian"
+      ],
+      "lat": 47.6134778,
+      "lon": -122.3470224,
+      "distance": 127
+    },
+    {
+      "id": 10976077404,
+      "name": "El Gaucho",
+      "address": "",
+      "cuisines": [
+        "argentinian",
+        "steak house"
+      ],
+      "lat": 47.6121851,
+      "lon": -122.3461816,
+      "distance": 131
+    },
+    {
+      "id": 2327663068,
+      "name": "Bangrak Market",
+      "address": "2319 2nd Avenue",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6143274,
+      "lon": -122.3465048,
+      "distance": 149
+    },
+    {
+      "id": 2778696020,
+      "name": "Limoncello Belltown",
+      "address": "2326 1st Avenue",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6139958,
+      "lon": -122.3472584,
+      "distance": 165
+    },
+    {
+      "id": 2327663073,
+      "name": "Tavol\u00e0ta",
+      "address": "2323 2nd Avenue",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6144388,
+      "lon": -122.3466684,
+      "distance": 166
+    },
+    {
+      "id": 2327716583,
+      "name": "Local Pho",
+      "address": "2230 3rd Avenue",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6146748,
+      "lon": -122.344391,
+      "distance": 176
+    },
+    {
+      "id": 2327716618,
+      "name": "Korean Bamboo",
+      "address": "2236 3rd Avenue",
+      "cuisines": [
+        "korean"
+      ],
+      "lat": 47.6147308,
+      "lon": -122.344501,
+      "distance": 178
+    },
+    {
+      "id": 2327663082,
+      "name": "Buckley's",
+      "address": "2331 2nd Avenue",
+      "cuisines": [
+        "burger",
+        "fish and chips"
+      ],
+      "lat": 47.6145851,
+      "lon": -122.3469171,
+      "distance": 190
+    },
+    {
+      "id": 4392709606,
+      "name": "Aburiya Bento House",
+      "address": "2100 Western Avenue",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6113723,
+      "lon": -122.344868,
+      "distance": 210
+    },
+    {
+      "id": 2327651984,
+      "name": "Imperial Lounge",
+      "address": "2400 1st Avenue",
+      "cuisines": [
+        "burger"
+      ],
+      "lat": 47.6143664,
+      "lon": -122.3477997,
+      "distance": 222
+    },
+    {
+      "id": 2327651989,
+      "name": "Shiro's Sushi",
+      "address": "2401 2nd Avenue",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6147974,
+      "lon": -122.3472959,
+      "distance": 226
+    },
+    {
+      "id": 2327716528,
+      "name": "Kanak",
+      "address": "2211 4th Avenue",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6147395,
+      "lon": -122.3432264,
+      "distance": 231
+    },
+    {
+      "id": 5102379625,
+      "name": "La Vita \u00e9 Bella",
+      "address": "2411 2nd Avenue",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.614919,
+      "lon": -122.3475186,
+      "distance": 247
+    }
+  ],
+  "Capitol Hill": [
+    {
+      "id": 2131717379,
+      "name": "Star",
+      "address": "538 Broadway East",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6241073,
+      "lon": -122.3207443,
+      "distance": 180
+    },
+    {
+      "id": 2131716914,
+      "name": "La Cocina y Cantina",
+      "address": "432 Broadway East",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6229474,
+      "lon": -122.3207259,
+      "distance": 202
+    },
+    {
+      "id": 2131716963,
+      "name": "Carrello",
+      "address": "622 Broadway East",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6249602,
+      "lon": -122.3205321,
+      "distance": 205
+    },
+    {
+      "id": 1223295896,
+      "name": "Pho Than Brothers",
+      "address": "527 Broadway East",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6238838,
+      "lon": -122.3211171,
+      "distance": 206
+    },
+    {
+      "id": 2077157840,
+      "name": "Local Bigger Burger",
+      "address": "515 Broadway East",
+      "cuisines": [
+        "burger"
+      ],
+      "lat": 47.62365,
+      "lon": -122.321114,
+      "distance": 206
+    },
+    {
+      "id": 2131716887,
+      "name": "Capitale",
+      "address": "426 Broadway East",
+      "cuisines": [
+        "pizza",
+        "italian"
+      ],
+      "lat": 47.622812,
+      "lon": -122.3207093,
+      "distance": 208
+    },
+    {
+      "id": 2131716956,
+      "name": "BusanJeong",
+      "address": "618 Broadway East",
+      "cuisines": [
+        "korean"
+      ],
+      "lat": 47.6249235,
+      "lon": -122.3206979,
+      "distance": 212
+    },
+    {
+      "id": 2131716853,
+      "name": "Broadway Wok",
+      "address": "420 Broadway East",
+      "cuisines": [
+        "chinese",
+        "thai"
+      ],
+      "lat": 47.6226482,
+      "lon": -122.3206951,
+      "distance": 218
+    },
+    {
+      "id": 2158667875,
+      "name": "Ishoni Yakiniku",
+      "address": "611 Broadway East",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6246337,
+      "lon": -122.3211449,
+      "distance": 226
+    },
+    {
+      "id": 2077157833,
+      "name": "Rom Mai Thai",
+      "address": "613 Broadway East",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6247346,
+      "lon": -122.32115,
+      "distance": 231
+    },
+    {
+      "id": 2131716777,
+      "name": "Du\u00e9 Cucina Italiana",
+      "address": "412 Broadway East",
+      "cuisines": [
+        "pasta"
+      ],
+      "lat": 47.6224488,
+      "lon": -122.3207132,
+      "distance": 233
+    },
+    {
+      "id": 2077157832,
+      "name": "Altura",
+      "address": "617 Broadway East",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6248147,
+      "lon": -122.3211555,
+      "distance": 235
+    },
+    {
+      "id": 2077157830,
+      "name": "Aoki Sushi & Grill",
+      "address": "621 Broadway East",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6249184,
+      "lon": -122.3211244,
+      "distance": 239
+    },
+    {
+      "id": 2131716758,
+      "name": "Pinto Bistro Thai & Sushi Bar",
+      "address": "408 Broadway East",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6222936,
+      "lon": -122.3207061,
+      "distance": 244
+    },
+    {
+      "id": 2131716752,
+      "name": "Seoul Tofu & Jjim",
+      "address": "406 Broadway East",
+      "cuisines": [
+        "korean"
+      ],
+      "lat": 47.6222063,
+      "lon": -122.3207127,
+      "distance": 252
+    },
+    {
+      "id": 206074441,
+      "name": "Birreria Jalisco",
+      "address": "324 Broadway East",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6218245,
+      "lon": -122.320498,
+      "distance": 274
+    },
+    {
+      "id": 2158750716,
+      "name": "Rondo",
+      "address": "224 Broadway East",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6207375,
+      "lon": -122.3206369,
+      "distance": 383
+    },
+    {
+      "id": 1539274997,
+      "name": "Jamjuree",
+      "address": "509 15th Avenue East",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6234297,
+      "lon": -122.3128279,
+      "distance": 417
+    },
+    {
+      "id": 2131651276,
+      "name": "El Farol Mexican",
+      "address": "1467 East Republican Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6229898,
+      "lon": -122.3129329,
+      "distance": 417
+    },
+    {
+      "id": 6466869097,
+      "name": "Galbi Burger",
+      "address": "219 Broadway East",
+      "cuisines": [
+        "burger",
+        "korean"
+      ],
+      "lat": 47.6205781,
+      "lon": -122.3213415,
+      "distance": 424
+    }
+  ],
+  "Central District": [
+    {
+      "id": 2375322841,
+      "name": "Soulful Dishes",
+      "address": "1800 East Yesler Way",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6018074,
+      "lon": -122.3087429,
+      "distance": 149
+    },
+    {
+      "id": 6797710615,
+      "name": "Wonder Ethiopian Restaurant & Sport Bar",
+      "address": "1800 South Jackson Street",
+      "cuisines": [
+        "ethiopian"
+      ],
+      "lat": 47.5993658,
+      "lon": -122.3080024,
+      "distance": 416
+    },
+    {
+      "id": 2374097468,
+      "name": "Northwest Tofu",
+      "address": "1911 South Jackson Street",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.5991437,
+      "lon": -122.3070658,
+      "distance": 449
+    },
+    {
+      "id": 10117794722,
+      "name": "Shewa-Ber Bar & Restaurant",
+      "address": "1801 South Jackson Street",
+      "cuisines": [
+        "ethiopian"
+      ],
+      "lat": 47.5990718,
+      "lon": -122.3085974,
+      "distance": 449
+    },
+    {
+      "id": 1437179292,
+      "name": "Moonlight Cafe",
+      "address": "1919 South Jackson Street",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.5989882,
+      "lon": -122.3067239,
+      "distance": 472
+    }
+  ],
+  "Chinatown-International District": [
+    {
+      "id": 2434527211,
+      "name": "Szechuan Noodle Bowl",
+      "address": "420 8th Avenue South",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.5985046,
+      "lon": -122.3222891,
+      "distance": 21
+    },
+    {
+      "id": 2434527205,
+      "name": "Green Leaf",
+      "address": "418 8th Avenue South",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.5985994,
+      "lon": -122.3222896,
+      "distance": 30
+    },
+    {
+      "id": 2434527405,
+      "name": "Fortuna Cafe",
+      "address": "711 South King Street",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.598235,
+      "lon": -122.3231892,
+      "distance": 56
+    },
+    {
+      "id": 235385483,
+      "name": "Diamond Bay Seattle",
+      "address": "409 8th Avenue South",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.5988794,
+      "lon": -122.3228467,
+      "distance": 65
+    },
+    {
+      "id": 2434527219,
+      "name": "Jade Garden Restaurant",
+      "address": "424 7th Avenue South",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.5984709,
+      "lon": -122.323587,
+      "distance": 85
+    },
+    {
+      "id": 2434527283,
+      "name": "Bun",
+      "address": "516 7th Avenue South",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.5978531,
+      "lon": -122.3235819,
+      "distance": 101
+    },
+    {
+      "id": 2434527194,
+      "name": "Ph\u00f3 Ba",
+      "address": "415 7th Avenue South",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.5987561,
+      "lon": -122.3239381,
+      "distance": 119
+    },
+    {
+      "id": 2434527377,
+      "name": "World Pizza",
+      "address": "672 South King Street",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.5984658,
+      "lon": -122.3240964,
+      "distance": 123
+    },
+    {
+      "id": 2434527369,
+      "name": "A+ Hong Kong Kitchen",
+      "address": "667 South King Street",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.5982421,
+      "lon": -122.3242722,
+      "distance": 136
+    },
+    {
+      "id": 2434527381,
+      "name": "J Sushi",
+      "address": "674 South Weller Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.597626,
+      "lon": -122.3239265,
+      "distance": 136
+    },
+    {
+      "id": 2434527375,
+      "name": "Gan Bei",
+      "address": "670 South Weller Street",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.5976268,
+      "lon": -122.3240809,
+      "distance": 146
+    },
+    {
+      "id": 1610913839,
+      "name": "Sushi%AYCE",
+      "address": "660 South King Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.5984711,
+      "lon": -122.3244898,
+      "distance": 152
+    },
+    {
+      "id": 8098614654,
+      "name": "Phnom Penh Noodle House",
+      "address": "913 South Jackson Street",
+      "cuisines": [
+        "cambodian"
+      ],
+      "lat": 47.5990197,
+      "lon": -122.320654,
+      "distance": 154
+    },
+    {
+      "id": 2434527351,
+      "name": "Kau Kau Barbecue",
+      "address": "656 South King Street",
+      "cuisines": [
+        "barbecue",
+        "asian"
+      ],
+      "lat": 47.5984711,
+      "lon": -122.3246971,
+      "distance": 168
+    },
+    {
+      "id": 2434531530,
+      "name": "Ocean Star Seafood Restaurant",
+      "address": "605 7th Avenue South",
+      "cuisines": [
+        "seafood"
+      ],
+      "lat": 47.5973447,
+      "lon": -122.3242035,
+      "distance": 172
+    },
+    {
+      "id": 2434527349,
+      "name": "Tai Tung Restaurant",
+      "address": "655 South King Street",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.5982365,
+      "lon": -122.3247951,
+      "distance": 175
+    },
+    {
+      "id": 2434527222,
+      "name": "Fortune Garden",
+      "address": "424 Maynard Avenue South",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.5985137,
+      "lon": -122.3249044,
+      "distance": 184
+    },
+    {
+      "id": 2434527206,
+      "name": "Mike's Noodle House",
+      "address": "418 Maynard Avenue South",
+      "cuisines": [
+        "chinese",
+        "noodles"
+      ],
+      "lat": 47.5985988,
+      "lon": -122.3249044,
+      "distance": 185
+    },
+    {
+      "id": 2434531596,
+      "name": "663 Bistro",
+      "address": "663 South Weller Street",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.5974028,
+      "lon": -122.3244966,
+      "distance": 185
+    },
+    {
+      "id": 2434527348,
+      "name": "\u00c0 Ch\u00e2u",
+      "address": "655 South Jackson Street",
+      "cuisines": [
+        "asian",
+        "barbecue"
+      ],
+      "lat": 47.5990408,
+      "lon": -122.3247404,
+      "distance": 187
+    }
+  ],
+  "Columbia City": [
+    {
+      "id": 4882740844,
+      "name": "Pagliacci Pizza",
+      "address": "4901 Rainier Avenue South",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.5577709,
+      "lon": -122.2851943,
+      "distance": 16
+    },
+    {
+      "id": 2338546747,
+      "name": "Jackalope Tex-Mex & Cantina",
+      "address": "4868 Rainier Avenue South",
+      "cuisines": [
+        "tex-mex"
+      ],
+      "lat": 47.5580652,
+      "lon": -122.2849482,
+      "distance": 26
+    },
+    {
+      "id": 2338569329,
+      "name": "Island Soul",
+      "address": "4869 Rainier Avenue South",
+      "cuisines": [
+        "caribbean"
+      ],
+      "lat": 47.5581234,
+      "lon": -122.2854077,
+      "distance": 27
+    },
+    {
+      "id": 5695379352,
+      "name": "Wabi Sabi",
+      "address": "4909 Rainier Avenue South",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.5575964,
+      "lon": -122.2851258,
+      "distance": 36
+    },
+    {
+      "id": 5695379350,
+      "name": "Spice Room",
+      "address": "4909 Rainier Avenue South",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.5575069,
+      "lon": -122.2850905,
+      "distance": 46
+    },
+    {
+      "id": 2338569327,
+      "name": "La Medusa",
+      "address": "4857 Rainier Avenue South",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.5584666,
+      "lon": -122.2855677,
+      "distance": 67
+    },
+    {
+      "id": 1729930560,
+      "name": "Tutta Bella",
+      "address": "4918 Rainier Avenue South",
+      "cuisines": [
+        "pizza",
+        "italian"
+      ],
+      "lat": 47.5572106,
+      "lon": -122.2845232,
+      "distance": 94
+    },
+    {
+      "id": 7654116883,
+      "name": "The Comfort Zone",
+      "address": "",
+      "cuisines": [
+        "southern"
+      ],
+      "lat": 47.5566574,
+      "lon": -122.2840286,
+      "distance": 165
+    },
+    {
+      "id": 13352677464,
+      "name": "Spice Waala",
+      "address": "5024 Rainier Avenue South",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.556381,
+      "lon": -122.2836938,
+      "distance": 205
+    },
+    {
+      "id": 4882419722,
+      "name": "Safari Njema",
+      "address": "5041 Rainier Avenue South",
+      "cuisines": [
+        "kenyan"
+      ],
+      "lat": 47.5560381,
+      "lon": -122.2844734,
+      "distance": 215
+    }
+  ],
+  "Downtown": [
+    {
+      "id": 4993634447,
+      "name": "Tulio",
+      "address": "",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6074385,
+      "lon": -122.3324164,
+      "distance": 76
+    },
+    {
+      "id": 4993634448,
+      "name": "The George",
+      "address": "411 University Street",
+      "cuisines": [
+        "northwestern"
+      ],
+      "lat": 47.6084603,
+      "lon": -122.3337829,
+      "distance": 131
+    },
+    {
+      "id": 3559868715,
+      "name": "Redtrees",
+      "address": "",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6091945,
+      "lon": -122.3329473,
+      "distance": 137
+    },
+    {
+      "id": 4137555562,
+      "name": "Shuckers Oyster Bar",
+      "address": "411 University Street",
+      "cuisines": [
+        "seafood"
+      ],
+      "lat": 47.607669,
+      "lon": -122.3341491,
+      "distance": 159
+    },
+    {
+      "id": 3655967026,
+      "name": "Outlier",
+      "address": "1101 4th Avenue",
+      "cuisines": [
+        "regional"
+      ],
+      "lat": 47.6068323,
+      "lon": -122.3339089,
+      "distance": 194
+    },
+    {
+      "id": 2404244862,
+      "name": "Fogo de Ch\u00e3o",
+      "address": "400 University Street",
+      "cuisines": [
+        "brazilian",
+        "steak house"
+      ],
+      "lat": 47.6084212,
+      "lon": -122.3347567,
+      "distance": 200
+    },
+    {
+      "id": 2320984410,
+      "name": "Purple Cafe and Wine Bar - Seattle",
+      "address": "1225 4th Avenue",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6079644,
+      "lon": -122.3349071,
+      "distance": 209
+    },
+    {
+      "id": 4617448916,
+      "name": "World Fresh Asian Eatery",
+      "address": "",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.6100576,
+      "lon": -122.332665,
+      "distance": 221
+    },
+    {
+      "id": 2404244797,
+      "name": "The Capital Grille",
+      "address": "1301 4th Avenue",
+      "cuisines": [
+        "steak house"
+      ],
+      "lat": 47.6082635,
+      "lon": -122.3351896,
+      "distance": 230
+    },
+    {
+      "id": 5862066264,
+      "name": "Madison Street Market & Deli",
+      "address": "920 5th Avenue",
+      "cuisines": [
+        "sandwich"
+      ],
+      "lat": 47.6060067,
+      "lon": -122.331097,
+      "distance": 244
+    },
+    {
+      "id": 543831126,
+      "name": "Ananas Pizzeria",
+      "address": "1106 8th Avenue",
+      "cuisines": [
+        "pizza",
+        "sandwich"
+      ],
+      "lat": 47.6089928,
+      "lon": -122.3290726,
+      "distance": 249
+    },
+    {
+      "id": 2404238298,
+      "name": "Cortina",
+      "address": "621 Union Street",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6103382,
+      "lon": -122.3327365,
+      "distance": 253
+    },
+    {
+      "id": 4039354689,
+      "name": "Vivienne's Bistro",
+      "address": "600 Union Street",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.6103644,
+      "lon": -122.3335166,
+      "distance": 272
+    },
+    {
+      "id": 397023122,
+      "name": "Kudedon Sushi",
+      "address": "1323 4th Avenue",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6087152,
+      "lon": -122.3356639,
+      "distance": 274
+    },
+    {
+      "id": 232080293,
+      "name": "Nom House",
+      "address": "1111 3rd Avenue",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6062623,
+      "lon": -122.3352637,
+      "distance": 311
+    },
+    {
+      "id": 3996640120,
+      "name": "Kanpai Sushi & Wine Bar",
+      "address": "900 8th Avenue",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6074075,
+      "lon": -122.3277954,
+      "distance": 333
+    },
+    {
+      "id": 2404231221,
+      "name": "Alder & Ash",
+      "address": "629 Pike Street",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6113383,
+      "lon": -122.3334588,
+      "distance": 373
+    },
+    {
+      "id": 4458635042,
+      "name": "Red Bowls",
+      "address": "",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.6046896,
+      "lon": -122.3329182,
+      "distance": 383
+    },
+    {
+      "id": 2404249328,
+      "name": "Wild Ginger - Seattle",
+      "address": "1401 3rd Avenue",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.6087816,
+      "lon": -122.3371955,
+      "distance": 387
+    },
+    {
+      "id": 4147984889,
+      "name": "Bebas & Amigos",
+      "address": "",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6047794,
+      "lon": -122.3298814,
+      "distance": 405
+    }
+  ],
+  "Eastlake": [
+    {
+      "id": 2268903433,
+      "name": "Pecado Bueno",
+      "address": "2356 Eastlake Avenue East",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6412896,
+      "lon": -122.3256284,
+      "distance": 52
+    },
+    {
+      "id": 1730897388,
+      "name": "Sushi Nori",
+      "address": "2366 Eastlake Avenue East",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.641428,
+      "lon": -122.325667,
+      "distance": 67
+    },
+    {
+      "id": 1730897376,
+      "name": "Pazzo's Pizza & Bar",
+      "address": "2307 Eastlake Avenue East",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6400585,
+      "lon": -122.3260795,
+      "distance": 89
+    },
+    {
+      "id": 2268903463,
+      "name": "Otter Bar and Burger",
+      "address": "2379 Eastlake Avenue East",
+      "cuisines": [
+        "burger",
+        "milkshake"
+      ],
+      "lat": 47.6419326,
+      "lon": -122.3261004,
+      "distance": 126
+    },
+    {
+      "id": 1735751042,
+      "name": "Son of a Butcher",
+      "address": "2236 Eastlake Avenue East",
+      "cuisines": [
+        "korean"
+      ],
+      "lat": 47.6393506,
+      "lon": -122.325512,
+      "distance": 164
+    },
+    {
+      "id": 3548137443,
+      "name": "Mioposto Pizzeria",
+      "address": "2501 Eastlake Avenue East",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.642285,
+      "lon": -122.3261078,
+      "distance": 165
+    },
+    {
+      "id": 7792930324,
+      "name": "Gyro House",
+      "address": "2355 10th Avenue East",
+      "cuisines": [
+        "gyros",
+        "mediterranean"
+      ],
+      "lat": 47.641282,
+      "lon": -122.3204594,
+      "distance": 397
+    },
+    {
+      "id": 2270112970,
+      "name": "D\u2019 La Santa",
+      "address": "2359 10th Avenue East",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6412335,
+      "lon": -122.3202059,
+      "distance": 415
+    },
+    {
+      "id": 799990460,
+      "name": "Pagliacci Pizza",
+      "address": "",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6414613,
+      "lon": -122.319895,
+      "distance": 442
+    }
+  ],
+  "First Hill": [
+    {
+      "id": 2159322689,
+      "name": "Italian Family Pizza",
+      "address": "1028 Madison Street",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6093645,
+      "lon": -122.3253994,
+      "distance": 32
+    },
+    {
+      "id": 2159322635,
+      "name": "Gyro First",
+      "address": "1007 Boren Avenue",
+      "cuisines": [
+        "mediterranean"
+      ],
+      "lat": 47.609488,
+      "lon": -122.3254959,
+      "distance": 43
+    },
+    {
+      "id": 2159322640,
+      "name": "Gold Coast Ghal Kitchen",
+      "address": "1009 Boren Avenue",
+      "cuisines": [
+        "west african"
+      ],
+      "lat": 47.6095393,
+      "lon": -122.325541,
+      "distance": 49
+    },
+    {
+      "id": 2159322663,
+      "name": "Pho Saigon",
+      "address": "1016 Madison Street",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6092429,
+      "lon": -122.32571,
+      "distance": 55
+    },
+    {
+      "id": 2159322575,
+      "name": "206 Burger Company",
+      "address": "1000 Madison Street",
+      "cuisines": [
+        "burger"
+      ],
+      "lat": 47.6090339,
+      "lon": -122.3261909,
+      "distance": 95
+    },
+    {
+      "id": 4360887361,
+      "name": "Blue Water Taco Grill",
+      "address": "1213 Madison Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6097472,
+      "lon": -122.323339,
+      "distance": 133
+    },
+    {
+      "id": 3996640120,
+      "name": "Kanpai Sushi & Wine Bar",
+      "address": "900 8th Avenue",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6074075,
+      "lon": -122.3277954,
+      "distance": 298
+    },
+    {
+      "id": 543831126,
+      "name": "Ananas Pizzeria",
+      "address": "1106 8th Avenue",
+      "cuisines": [
+        "pizza",
+        "sandwich"
+      ],
+      "lat": 47.6089928,
+      "lon": -122.3290726,
+      "distance": 308
+    },
+    {
+      "id": 10281498858,
+      "name": "Di Fiora",
+      "address": "1320 University Street",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.6128824,
+      "lon": -122.3240874,
+      "distance": 403
+    },
+    {
+      "id": 4317158985,
+      "name": "Jimmy's on Broadway",
+      "address": "1100 Broadway",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6114544,
+      "lon": -122.32052,
+      "distance": 410
+    },
+    {
+      "id": 6319844185,
+      "name": "Secret Burger Kitchen",
+      "address": "554 Broadway",
+      "cuisines": [
+        "burger"
+      ],
+      "lat": 47.6070923,
+      "lon": -122.320357,
+      "distance": 425
+    },
+    {
+      "id": 236777601,
+      "name": "IHOP",
+      "address": "950 East Madison Street",
+      "cuisines": [
+        "breakfast",
+        "pancake"
+      ],
+      "lat": 47.6118717,
+      "lon": -122.3197223,
+      "distance": 486
+    },
+    {
+      "id": 7997435434,
+      "name": "Thai Lucene",
+      "address": "412 Broadway",
+      "cuisines": [
+        "noodle",
+        "thai"
+      ],
+      "lat": 47.6060965,
+      "lon": -122.3205276,
+      "distance": 488
+    }
+  ],
+  "Fremont": [
+    {
+      "id": 1904598347,
+      "name": "Jai Thai",
+      "address": "3423 Fremont Avenue North",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6503182,
+      "lon": -122.3500891,
+      "distance": 17
+    },
+    {
+      "id": 1788044518,
+      "name": "Paran",
+      "address": "3424 Fremont Avenue North",
+      "cuisines": [
+        "korean"
+      ],
+      "lat": 47.6503638,
+      "lon": -122.3496403,
+      "distance": 28
+    },
+    {
+      "id": 1597141275,
+      "name": "Esters Enoteca",
+      "address": "3416 Fremont Avenue North",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6501282,
+      "lon": -122.3496228,
+      "distance": 45
+    },
+    {
+      "id": 1305387315,
+      "name": "Made in House",
+      "address": "3508 Fremont Place North",
+      "cuisines": [
+        "korean"
+      ],
+      "lat": 47.6508415,
+      "lon": -122.35025,
+      "distance": 47
+    },
+    {
+      "id": 2049191860,
+      "name": "CrackleMi",
+      "address": "709 North 35th Street",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6502979,
+      "lon": -122.349338,
+      "distance": 51
+    },
+    {
+      "id": 1597132769,
+      "name": "Fremont Pizza",
+      "address": "3510 Fremont Avenue North",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6509565,
+      "lon": -122.3497063,
+      "distance": 60
+    },
+    {
+      "id": 1248758907,
+      "name": "Pho Than Brothers",
+      "address": "626 North 34th Street",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.649881,
+      "lon": -122.3501408,
+      "distance": 65
+    },
+    {
+      "id": 1248749815,
+      "name": "Sabbverr",
+      "address": "3410 Fremont Avenue North",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6499101,
+      "lon": -122.3495767,
+      "distance": 68
+    },
+    {
+      "id": 2167231357,
+      "name": "El Camino",
+      "address": "607 North 35th Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6505296,
+      "lon": -122.3509101,
+      "distance": 70
+    },
+    {
+      "id": 1597132764,
+      "name": "Kamakura Japanese Cuisine",
+      "address": "3520 Fremont Avenue North",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6511647,
+      "lon": -122.349716,
+      "distance": 82
+    },
+    {
+      "id": 2167253568,
+      "name": "Kin Len Thai Night Bites",
+      "address": "3517 Fremont Avenue North",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.651241,
+      "lon": -122.3501319,
+      "distance": 88
+    },
+    {
+      "id": 1788044520,
+      "name": "Pel'Meni Dumpling Tzar",
+      "address": "3516 Fremont Place North",
+      "cuisines": [
+        "russian"
+      ],
+      "lat": 47.6511373,
+      "lon": -122.3505961,
+      "distance": 89
+    },
+    {
+      "id": 1292453901,
+      "name": "Kayava.",
+      "address": "704 North 34th Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6496345,
+      "lon": -122.3493242,
+      "distance": 103
+    },
+    {
+      "id": 1668178497,
+      "name": "Sinbad Express",
+      "address": "3526 Fremont Place North",
+      "cuisines": [
+        "middle eastern"
+      ],
+      "lat": 47.6512525,
+      "lon": -122.3507589,
+      "distance": 106
+    },
+    {
+      "id": 1300412359,
+      "name": "Dreamland",
+      "address": "3401 Evanston Avenue North",
+      "cuisines": [
+        "breakfast"
+      ],
+      "lat": 47.6500149,
+      "lon": -122.351523,
+      "distance": 125
+    },
+    {
+      "id": 2830415203,
+      "name": "19 Gold",
+      "address": "3601 Fremont Avenue North",
+      "cuisines": [
+        "taiwanese"
+      ],
+      "lat": 47.6515391,
+      "lon": -122.3504629,
+      "distance": 126
+    },
+    {
+      "id": 3375723358,
+      "name": "SWel",
+      "address": "3417 Evanston Avenue North",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6506782,
+      "lon": -122.3516953,
+      "distance": 130
+    },
+    {
+      "id": 5253422600,
+      "name": "Tivoli",
+      "address": "730 North 34th Street",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.649559,
+      "lon": -122.3484774,
+      "distance": 150
+    },
+    {
+      "id": 2144896713,
+      "name": "Red Star Taco Bar",
+      "address": "513 North 36th Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6513877,
+      "lon": -122.351597,
+      "distance": 159
+    },
+    {
+      "id": 2167340900,
+      "name": "Caf\u00e9 Turko",
+      "address": "750 North 34th Street",
+      "cuisines": [
+        "turkish"
+      ],
+      "lat": 47.6494266,
+      "lon": -122.347834,
+      "distance": 197
+    }
+  ],
+  "Pioneer Square": [
+    {
+      "id": 1216905643,
+      "name": "Rojo's Mexican Food",
+      "address": "217 James Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6024972,
+      "lon": -122.3317903,
+      "distance": 41
+    },
+    {
+      "id": 1216904369,
+      "name": "Chuck's Hole in the Wall Barbecue",
+      "address": "215 James Street",
+      "cuisines": [
+        "american",
+        "barbecue"
+      ],
+      "lat": 47.6024738,
+      "lon": -122.3318467,
+      "distance": 46
+    },
+    {
+      "id": 1216903483,
+      "name": "Fusion Bistro",
+      "address": "601 2nd Avenue",
+      "cuisines": [
+        "indian, fusion"
+      ],
+      "lat": 47.6023199,
+      "lon": -122.332846,
+      "distance": 120
+    },
+    {
+      "id": 2351695517,
+      "name": "Tats Delicatessen",
+      "address": "159 Yesler Way",
+      "cuisines": [
+        "sandwich"
+      ],
+      "lat": 47.601597,
+      "lon": -122.332352,
+      "distance": 145
+    },
+    {
+      "id": 6988334415,
+      "name": "Nirmal\u2019s",
+      "address": "106 Occidental Avenue South",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6014622,
+      "lon": -122.3326533,
+      "distance": 170
+    },
+    {
+      "id": 2351695469,
+      "name": "Drunken Pizza & Pocha",
+      "address": "108 Occidental Avenue South",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6014065,
+      "lon": -122.3326507,
+      "distance": 175
+    },
+    {
+      "id": 5867076486,
+      "name": "Jack's BBQ",
+      "address": "",
+      "cuisines": [
+        "barbecue"
+      ],
+      "lat": 47.6043145,
+      "lon": -122.330759,
+      "distance": 182
+    },
+    {
+      "id": 5816602953,
+      "name": "Elemental Pizza - Columbia Center",
+      "address": "",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6043863,
+      "lon": -122.3306196,
+      "distance": 193
+    },
+    {
+      "id": 13239718701,
+      "name": "Four Diamonds Vietnamese Cuisine",
+      "address": "164 South Washington Street",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6009992,
+      "lon": -122.3321329,
+      "distance": 200
+    },
+    {
+      "id": 226321143,
+      "name": "McCoy's Firehouse BBQ",
+      "address": "173 South Washington Street",
+      "cuisines": [
+        "american",
+        "barbecue"
+      ],
+      "lat": 47.6007056,
+      "lon": -122.3318195,
+      "distance": 226
+    },
+    {
+      "id": 2351695567,
+      "name": "Asia Ginger Teriyaki",
+      "address": "209 2nd Avenue South",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.6005131,
+      "lon": -122.331795,
+      "distance": 247
+    },
+    {
+      "id": 4147984789,
+      "name": "Chew Chews",
+      "address": "603 6th Avenue",
+      "cuisines": [
+        "buffet"
+      ],
+      "lat": 47.6046747,
+      "lon": -122.3297705,
+      "distance": 247
+    },
+    {
+      "id": 4458635042,
+      "name": "Red Bowls",
+      "address": "",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.6046896,
+      "lon": -122.3329182,
+      "distance": 248
+    },
+    {
+      "id": 4147984889,
+      "name": "Bebas & Amigos",
+      "address": "",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6047794,
+      "lon": -122.3298814,
+      "distance": 254
+    },
+    {
+      "id": 6498483085,
+      "name": "Biryani and Curry King",
+      "address": "105 1st Avenue South",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.6014685,
+      "lon": -122.3343712,
+      "distance": 265
+    },
+    {
+      "id": 2351695721,
+      "name": "84 Yesler",
+      "address": "84 Yesler Way",
+      "cuisines": [
+        "pasta",
+        "seafood"
+      ],
+      "lat": 47.6018664,
+      "lon": -122.3350847,
+      "distance": 295
+    },
+    {
+      "id": 2351712237,
+      "name": "Darkalino's",
+      "address": "300 Occidental Avenue South",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.5999224,
+      "lon": -122.332691,
+      "distance": 326
+    },
+    {
+      "id": 1398968948,
+      "name": "Pass D Jollof",
+      "address": "209 1st Avenue South",
+      "cuisines": [
+        "african"
+      ],
+      "lat": 47.600512,
+      "lon": -122.3343914,
+      "distance": 334
+    },
+    {
+      "id": 2351695585,
+      "name": "Luigi\u2019s",
+      "address": "211 1st Avenue South",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6004013,
+      "lon": -122.3343967,
+      "distance": 344
+    },
+    {
+      "id": 2404316454,
+      "name": "Bibim Bap",
+      "address": "95 Marion Street",
+      "cuisines": [
+        "korean"
+      ],
+      "lat": 47.6037539,
+      "lon": -122.3358006,
+      "distance": 352
+    }
+  ],
+  "Queen Anne": [
+    {
+      "id": 188302484,
+      "name": "Queen C\u00e0ph\u00ea",
+      "address": "2231 Queen Anne Avenue North",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6392841,
+      "lon": -122.3571947,
+      "distance": 266
+    },
+    {
+      "id": 226145778,
+      "name": "B&Z Family Mexican Restaurant",
+      "address": "2232 Queen Anne Avenue North",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6394389,
+      "lon": -122.3566455,
+      "distance": 307
+    },
+    {
+      "id": 2019051184,
+      "name": "How to Cook a Wolf - Queen Anne",
+      "address": "2208 Queen Anne Avenue North",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6387102,
+      "lon": -122.3567358,
+      "distance": 312
+    },
+    {
+      "id": 2019051186,
+      "name": "Grappa",
+      "address": "2 Boston Street",
+      "cuisines": [
+        "mediterranean"
+      ],
+      "lat": 47.6385016,
+      "lon": -122.3567302,
+      "distance": 319
+    },
+    {
+      "id": 2015644408,
+      "name": "Isarn Thai Soul Kitchen",
+      "address": "2125 Queen Anne Avenue North",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6379528,
+      "lon": -122.3571118,
+      "distance": 320
+    },
+    {
+      "id": 2015644385,
+      "name": "El Mezcalito",
+      "address": "2123 Queen Anne Avenue North",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6379208,
+      "lon": -122.3571128,
+      "distance": 322
+    },
+    {
+      "id": 2015644419,
+      "name": "Cornelly",
+      "address": "2121 Queen Anne Avenue North",
+      "cuisines": [
+        "italian",
+        "pizza"
+      ],
+      "lat": 47.6378377,
+      "lon": -122.3571242,
+      "distance": 326
+    },
+    {
+      "id": 2019051190,
+      "name": "Orrapin",
+      "address": "10 Boston Street",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6385109,
+      "lon": -122.3564728,
+      "distance": 337
+    },
+    {
+      "id": 2019051181,
+      "name": "Ikiiki",
+      "address": "12 Boston Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6385159,
+      "lon": -122.3563471,
+      "distance": 346
+    },
+    {
+      "id": 2542052521,
+      "name": "Big Max Burger Co.",
+      "address": "1935 Queen Anne Avenue North",
+      "cuisines": [
+        "burger"
+      ],
+      "lat": 47.6370237,
+      "lon": -122.3571369,
+      "distance": 384
+    },
+    {
+      "id": 1957956606,
+      "name": "Malena's Taco Shop",
+      "address": "620 West McGraw Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6397012,
+      "lon": -122.3659746,
+      "distance": 392
+    },
+    {
+      "id": 2148525793,
+      "name": "Zeeks Pizza - Queen Anne",
+      "address": "1915 Queen Anne Avenue North",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6365164,
+      "lon": -122.3572078,
+      "distance": 422
+    }
+  ],
+  "Ravenna": [
+    {
+      "id": 2462325274,
+      "name": "Kricket Club",
+      "address": "2404 Northeast 65th Street",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6758846,
+      "lon": -122.3013838,
+      "distance": 55
+    },
+    {
+      "id": 2462325264,
+      "name": "Wataru",
+      "address": "2400 Northeast 65th Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6759647,
+      "lon": -122.3014961,
+      "distance": 65
+    },
+    {
+      "id": 2921333902,
+      "name": "Isarn Thai Soul Kitchen",
+      "address": "2316 Northeast 65th Street",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6758953,
+      "lon": -122.3020897,
+      "distance": 107
+    },
+    {
+      "id": 220924132,
+      "name": "Zouave",
+      "address": "2615 Northeast 65th Street",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6756571,
+      "lon": -122.2987567,
+      "distance": 144
+    },
+    {
+      "id": 2462325124,
+      "name": "Harissa",
+      "address": "2255 Northeast 65th Street",
+      "cuisines": [
+        "mediterranean"
+      ],
+      "lat": 47.6756728,
+      "lon": -122.30341,
+      "distance": 205
+    },
+    {
+      "id": 2462325043,
+      "name": "Seattle Samosa",
+      "address": "2122 Northeast 65th Street",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6759086,
+      "lon": -122.304101,
+      "distance": 257
+    },
+    {
+      "id": 2462325006,
+      "name": "Zeeks Pizza - Ravenna",
+      "address": "2108 Northeast 65th Street",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6759104,
+      "lon": -122.3047966,
+      "distance": 309
+    }
+  ],
+  "Roosevelt": [
+    {
+      "id": 2434503884,
+      "name": "Due Cucina",
+      "address": "1201 Northeast 65th Street",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6756922,
+      "lon": -122.3155089,
+      "distance": 18
+    },
+    {
+      "id": 9133372344,
+      "name": "Poke Fresh",
+      "address": "1026 Northeast 65th Street",
+      "cuisines": [
+        "hawaiian",
+        "japanese"
+      ],
+      "lat": 47.6759886,
+      "lon": -122.3165286,
+      "distance": 67
+    },
+    {
+      "id": 2434504324,
+      "name": "An Nam Pho",
+      "address": "6510 Roosevelt Way Northeast",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6762455,
+      "lon": -122.3172087,
+      "distance": 125
+    },
+    {
+      "id": 10781050940,
+      "name": "Papa's Kitchen",
+      "address": "1010 Northeast 66th Street",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6766979,
+      "lon": -122.3167627,
+      "distance": 127
+    },
+    {
+      "id": 13342135102,
+      "name": "PaPa Kitchen",
+      "address": "6600 Roosevelt Way Northeast",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6766987,
+      "lon": -122.3167639,
+      "distance": 127
+    },
+    {
+      "id": 1298729750,
+      "name": "Royal Palm",
+      "address": "6417 Roosevelt Way Northeast",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6756157,
+      "lon": -122.3175045,
+      "distance": 139
+    },
+    {
+      "id": 1128319495,
+      "name": "Bengal Tiger",
+      "address": "6509 Roosevelt Way Northeast",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6761594,
+      "lon": -122.3175071,
+      "distance": 143
+    },
+    {
+      "id": 1298727855,
+      "name": "Olympic Pizza & Pasta",
+      "address": "6413 Roosevelt Way Northeast",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6754261,
+      "lon": -122.3175098,
+      "distance": 144
+    },
+    {
+      "id": 12717169477,
+      "name": "Crawfish Chef",
+      "address": "",
+      "cuisines": [
+        "seafood"
+      ],
+      "lat": 47.6767383,
+      "lon": -122.3171638,
+      "distance": 151
+    },
+    {
+      "id": 3960260407,
+      "name": "Portage Bay Cafe and Catering",
+      "address": "900 Northeast 65th Street",
+      "cuisines": [
+        "organic",
+        "breakfast",
+        "brunch",
+        "lunch"
+      ],
+      "lat": 47.6759626,
+      "lon": -122.3183843,
+      "distance": 204
+    },
+    {
+      "id": 13088635086,
+      "name": "Taco Bus",
+      "address": "",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6749552,
+      "lon": -122.3183879,
+      "distance": 225
+    },
+    {
+      "id": 5706976227,
+      "name": "Sunlight Cafe",
+      "address": "6404 9th Avenue Northeast",
+      "cuisines": [
+        "coffee shop"
+      ],
+      "lat": 47.6751757,
+      "lon": -122.3185587,
+      "distance": 228
+    },
+    {
+      "id": 2816499410,
+      "name": "Thaprachan",
+      "address": "805 Northeast 65th Street",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6757117,
+      "lon": -122.3195,
+      "distance": 287
+    },
+    {
+      "id": 1695212221,
+      "name": "The Wayward Cafe",
+      "address": "801 Northeast 65th Street",
+      "cuisines": [
+        "american",
+        "burger",
+        "sandwich"
+      ],
+      "lat": 47.6757068,
+      "lon": -122.319878,
+      "distance": 315
+    },
+    {
+      "id": 5680731723,
+      "name": "Human People",
+      "address": "6105 Roosevelt Way Northeast",
+      "cuisines": [
+        "pizza",
+        "coffee shop"
+      ],
+      "lat": 47.6730696,
+      "lon": -122.3175409,
+      "distance": 336
+    },
+    {
+      "id": 2434504004,
+      "name": "Salvatore Ristorante Italiano",
+      "address": "6100 Roosevelt Way Northeast",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6728384,
+      "lon": -122.3172082,
+      "distance": 350
+    }
+  ],
+  "South Lake Union": [
+    {
+      "id": 2312083153,
+      "name": "Re:Public",
+      "address": "429 Westlake Avenue North",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6228842,
+      "lon": -122.3386938,
+      "distance": 39
+    },
+    {
+      "id": 6231005987,
+      "name": "Sizzle & Crunch",
+      "address": "500 9th Avenue North",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6239703,
+      "lon": -122.3389197,
+      "distance": 98
+    },
+    {
+      "id": 5267648595,
+      "name": "Ba Bar",
+      "address": "500 Terry Avenue North",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.623384,
+      "lon": -122.3368824,
+      "distance": 115
+    },
+    {
+      "id": 5478759536,
+      "name": "Paju",
+      "address": "513 Westlake Avenue North",
+      "cuisines": [
+        "korean"
+      ],
+      "lat": 47.6241961,
+      "lon": -122.3386645,
+      "distance": 117
+    },
+    {
+      "id": 10196087319,
+      "name": "Ba Bar Green",
+      "address": "",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.6233321,
+      "lon": -122.3368101,
+      "distance": 119
+    },
+    {
+      "id": 9932422526,
+      "name": "La Palmera",
+      "address": "",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6241812,
+      "lon": -122.3395327,
+      "distance": 142
+    },
+    {
+      "id": 2312083144,
+      "name": "LOCAL Public Eatery",
+      "address": "404 Terry Avenue North",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6221919,
+      "lon": -122.3369381,
+      "distance": 152
+    },
+    {
+      "id": 2312065981,
+      "name": "Portage Bay Cafe",
+      "address": "391 Terry Avenue North",
+      "cuisines": [
+        "regional"
+      ],
+      "lat": 47.6218203,
+      "lon": -122.3374338,
+      "distance": 165
+    },
+    {
+      "id": 4358029018,
+      "name": "Hurry Curry of Tokyo",
+      "address": "825 Harrison Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6219248,
+      "lon": -122.3401477,
+      "distance": 190
+    },
+    {
+      "id": 2312083197,
+      "name": "Cactus - South Lake Union",
+      "address": "350 Terry Avenue North",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6217286,
+      "lon": -122.336935,
+      "distance": 192
+    },
+    {
+      "id": 3994579957,
+      "name": "Buca di Beppo",
+      "address": "",
+      "cuisines": [
+        "italian"
+      ],
+      "lat": 47.6258467,
+      "lon": -122.3389449,
+      "distance": 301
+    },
+    {
+      "id": 11020185540,
+      "name": "Cork & Kale",
+      "address": "527 Fairview Avenue North",
+      "cuisines": [
+        "sandwich"
+      ],
+      "lat": 47.6241125,
+      "lon": -122.3345991,
+      "distance": 302
+    },
+    {
+      "id": 5680947222,
+      "name": "Jack\u2019s BBQ",
+      "address": "228 9th Avenue North",
+      "cuisines": [
+        "barbecue"
+      ],
+      "lat": 47.6204545,
+      "lon": -122.3396163,
+      "distance": 314
+    },
+    {
+      "id": 2623015767,
+      "name": "BB's Teriyaki Grill",
+      "address": "210 Westlake Avenue North",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.620245,
+      "lon": -122.338261,
+      "distance": 324
+    },
+    {
+      "id": 4817363151,
+      "name": "Meat Moot",
+      "address": "400 Fairview Avenue North",
+      "cuisines": [
+        "turkish"
+      ],
+      "lat": 47.6229871,
+      "lon": -122.3340538,
+      "distance": 324
+    },
+    {
+      "id": 13227004618,
+      "name": "Mikan Bento",
+      "address": "400 Fairview Avenue North",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6226769,
+      "lon": -122.3341067,
+      "distance": 324
+    },
+    {
+      "id": 5080055924,
+      "name": "Maria Sabina",
+      "address": "711 Westlake Avenue North",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6260615,
+      "lon": -122.3391062,
+      "distance": 326
+    },
+    {
+      "id": 4817363141,
+      "name": "Bar Harbor",
+      "address": "400 Fairview Avenue North",
+      "cuisines": [
+        "american",
+        "seafood"
+      ],
+      "lat": 47.6225363,
+      "lon": -122.3341067,
+      "distance": 327
+    },
+    {
+      "id": 2347953064,
+      "name": "Food Junction",
+      "address": "1165 Harrison Street",
+      "cuisines": [
+        "indian",
+        "street food"
+      ],
+      "lat": 47.6218807,
+      "lon": -122.3334793,
+      "distance": 393
+    },
+    {
+      "id": 2400043335,
+      "name": "Sushi Katsu-ya",
+      "address": "122 Westlake Avenue North",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6193834,
+      "lon": -122.338233,
+      "distance": 419
+    }
+  ],
+  "University District": [
+    {
+      "id": 1158416710,
+      "name": "Panda Noodle Bar",
+      "address": "4508 University Way Northeast",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.661549,
+      "lon": -122.312966,
+      "distance": 31
+    },
+    {
+      "id": 5908517116,
+      "name": "Solo Noodle",
+      "address": "1409 Northeast 45th Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6611456,
+      "lon": -122.3127199,
+      "distance": 37
+    },
+    {
+      "id": 9871365362,
+      "name": "Just Pok\u00e9",
+      "address": "",
+      "cuisines": [
+        "seafood"
+      ],
+      "lat": 47.6609428,
+      "lon": -122.3133195,
+      "distance": 41
+    },
+    {
+      "id": 2464037881,
+      "name": "U:Don",
+      "address": "4515 University Way Northeast",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6617852,
+      "lon": -122.3132959,
+      "distance": 55
+    },
+    {
+      "id": 1099460998,
+      "name": "Taste of Xi'an",
+      "address": "4523 University Way Northeast",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.6619755,
+      "lon": -122.3132932,
+      "distance": 76
+    },
+    {
+      "id": 2323794502,
+      "name": "Korean Tofu House Express",
+      "address": "4520 University Way Northeast",
+      "cuisines": [
+        "korean"
+      ],
+      "lat": 47.6620217,
+      "lon": -122.3129432,
+      "distance": 82
+    },
+    {
+      "id": 6056281491,
+      "name": "Sinners Pizza",
+      "address": "4529 University Way Northeast",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6621672,
+      "lon": -122.3132904,
+      "distance": 97
+    },
+    {
+      "id": 6230992086,
+      "name": "Genghis Cohen",
+      "address": "",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.6614307,
+      "lon": -122.3146389,
+      "distance": 112
+    },
+    {
+      "id": 1158405907,
+      "name": "Time Bistro",
+      "address": "4537b University Way Northeast",
+      "cuisines": [
+        "asian",
+        "chicken",
+        "diner",
+        "tea",
+        "vietnamese"
+      ],
+      "lat": 47.6623862,
+      "lon": -122.3132872,
+      "distance": 121
+    },
+    {
+      "id": 9828748238,
+      "name": "Qing Shu",
+      "address": "4311 University Way Northeast",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.6601888,
+      "lon": -122.3133323,
+      "distance": 124
+    },
+    {
+      "id": 2323794528,
+      "name": "Palmi Korean BBQ",
+      "address": "4538 University Way Northeast",
+      "cuisines": [
+        "korean"
+      ],
+      "lat": 47.6624429,
+      "lon": -122.3129273,
+      "distance": 128
+    },
+    {
+      "id": 1158403590,
+      "name": "Thai Tom",
+      "address": "4543 University Way Northeast",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.662514,
+      "lon": -122.3132854,
+      "distance": 135
+    },
+    {
+      "id": 1158402196,
+      "name": "Chuanzong Red Pepper",
+      "address": "4545 University Way Northeast",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.6626144,
+      "lon": -122.3132839,
+      "distance": 146
+    },
+    {
+      "id": 2464035794,
+      "name": "Samir's Mediterranean Grill",
+      "address": "1316 Northeast 43rd Street",
+      "cuisines": [
+        "mediterranean"
+      ],
+      "lat": 47.6599101,
+      "lon": -122.3135074,
+      "distance": 156
+    },
+    {
+      "id": 12423137377,
+      "name": "Naan Stop",
+      "address": "4549 University Way Northeast",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6627604,
+      "lon": -122.3132818,
+      "distance": 163
+    },
+    {
+      "id": 1158397930,
+      "name": "Costa's",
+      "address": "4559 University Way Northeast",
+      "cuisines": [
+        "greek"
+      ],
+      "lat": 47.6629612,
+      "lon": -122.3132789,
+      "distance": 185
+    },
+    {
+      "id": 1411675303,
+      "name": "N\u00faodle Express",
+      "address": "4245 University Way Northeast",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.6596112,
+      "lon": -122.3133326,
+      "distance": 188
+    },
+    {
+      "id": 1411671077,
+      "name": "Pho Shizzle",
+      "address": "4235 University Way Northeast",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6593411,
+      "lon": -122.3133401,
+      "distance": 218
+    },
+    {
+      "id": 223484895,
+      "name": "Slurp Station Aburasoba - UW",
+      "address": "4701 Brooklyn Avenue Northeast",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6632874,
+      "lon": -122.3145645,
+      "distance": 245
+    },
+    {
+      "id": 2322647961,
+      "name": "Chili's South Indian Cuisine",
+      "address": "4220 University Way Northeast",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6589834,
+      "lon": -122.313007,
+      "distance": 257
+    }
+  ],
+  "Wallingford": [
+    {
+      "id": 3033233528,
+      "name": "Chutneys Bistro",
+      "address": "1815 North 45th Street",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6606304,
+      "lon": -122.3358541,
+      "distance": 172
+    },
+    {
+      "id": 2135536814,
+      "name": "Julia's of Wallingford",
+      "address": "4401 Wallingford Avenue North",
+      "cuisines": [
+        "american",
+        "brunch"
+      ],
+      "lat": 47.6604268,
+      "lon": -122.3363818,
+      "distance": 186
+    },
+    {
+      "id": 880884927,
+      "name": "Secret Fort",
+      "address": "1911 North 45th Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6612793,
+      "lon": -122.3344738,
+      "distance": 202
+    },
+    {
+      "id": 2061048101,
+      "name": "Yoroshiku",
+      "address": "1913 North 45th Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6612815,
+      "lon": -122.3344363,
+      "distance": 202
+    },
+    {
+      "id": 2061048099,
+      "name": "Silver Tray",
+      "address": "2101 North 45th Street",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6612769,
+      "lon": -122.333602,
+      "distance": 209
+    },
+    {
+      "id": 13484533764,
+      "name": "Kostas Opa",
+      "address": "1924 North 45th Street",
+      "cuisines": [
+        "greek"
+      ],
+      "lat": 47.6615088,
+      "lon": -122.3341431,
+      "distance": 228
+    },
+    {
+      "id": 2061048103,
+      "name": "TNT Taqueria",
+      "address": "2114 North 45th Street",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6614974,
+      "lon": -122.3329383,
+      "distance": 249
+    },
+    {
+      "id": 2135536811,
+      "name": "Dumpling the Noodle",
+      "address": "1723 North 45th Street",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.661278,
+      "lon": -122.3363529,
+      "distance": 251
+    },
+    {
+      "id": 1292328941,
+      "name": "Pam's Kitchen",
+      "address": "1715 North 45th Street",
+      "cuisines": [
+        "caribbean",
+        "trinidadian"
+      ],
+      "lat": 47.6612777,
+      "lon": -122.3366054,
+      "distance": 263
+    },
+    {
+      "id": 4608566785,
+      "name": "Kokkaku",
+      "address": "2208 North 45th Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6614963,
+      "lon": -122.3320757,
+      "distance": 282
+    },
+    {
+      "id": 2380088392,
+      "name": "Seattle Dumpling House",
+      "address": "4504 Bagley Avenue North",
+      "cuisines": [
+        "dumplings"
+      ],
+      "lat": 47.6616681,
+      "lon": -122.3323852,
+      "distance": 285
+    },
+    {
+      "id": 1292326964,
+      "name": "45th Vegetarian Thai",
+      "address": "1718 North 45th Street",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6615191,
+      "lon": -122.3367749,
+      "distance": 292
+    },
+    {
+      "id": 1292324490,
+      "name": "Almanqal Mediterranean Grill",
+      "address": "1712 North 45th Street",
+      "cuisines": [
+        "mediterranean"
+      ],
+      "lat": 47.6614949,
+      "lon": -122.3369848,
+      "distance": 300
+    },
+    {
+      "id": 4049516632,
+      "name": "Pho Than Brothers",
+      "address": "2309 North 45th Street",
+      "cuisines": [
+        "vietnamese"
+      ],
+      "lat": 47.6612607,
+      "lon": -122.3309344,
+      "distance": 324
+    },
+    {
+      "id": 2328735754,
+      "name": "Issian",
+      "address": "1618 North 45th Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6615057,
+      "lon": -122.3382597,
+      "distance": 370
+    },
+    {
+      "id": 224037481,
+      "name": "Minato",
+      "address": "1616 North 45th Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.661579,
+      "lon": -122.338398,
+      "distance": 384
+    },
+    {
+      "id": 224037472,
+      "name": "Sisi Kay Thai",
+      "address": "1612 North 45th Street",
+      "cuisines": [
+        "thai"
+      ],
+      "lat": 47.6616331,
+      "lon": -122.338549,
+      "distance": 396
+    },
+    {
+      "id": 224037462,
+      "name": "Kozue",
+      "address": "1608 North 45th Street",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6616095,
+      "lon": -122.338686,
+      "distance": 403
+    },
+    {
+      "id": 215906656,
+      "name": "Atoma",
+      "address": "1411 North 45th Street",
+      "cuisines": [
+        "regional"
+      ],
+      "lat": 47.6611432,
+      "lon": -122.3400636,
+      "distance": 467
+    },
+    {
+      "id": 2170849969,
+      "name": "Spicy Hunan Kitchen",
+      "address": "4301 Interlake Avenue North",
+      "cuisines": [
+        "chinese"
+      ],
+      "lat": 47.659315,
+      "lon": -122.340888,
+      "distance": 490
+    }
+  ],
+  "West Seattle": [
+    {
+      "id": 2077272324,
+      "name": "Annapurna Cafe",
+      "address": "1831 Broadway",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6185701,
+      "lon": -122.321079,
+      "distance": 19
+    },
+    {
+      "id": 2077272323,
+      "name": "Albacha Restaurant",
+      "address": "1833 Broadway",
+      "cuisines": [
+        "mediterranean"
+      ],
+      "lat": 47.6186155,
+      "lon": -122.3211039,
+      "distance": 22
+    },
+    {
+      "id": 356551808,
+      "name": "Carmelo\u2019s Tacos",
+      "address": "101 Broadway East",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6188627,
+      "lon": -122.3210607,
+      "distance": 50
+    },
+    {
+      "id": 10899610891,
+      "name": "Glo's",
+      "address": "928 East Barbara Bailey Way",
+      "cuisines": [
+        "diner"
+      ],
+      "lat": 47.6188881,
+      "lon": -122.319941,
+      "distance": 107
+    },
+    {
+      "id": 2077272330,
+      "name": "Nacho Borracho",
+      "address": "209 Broadway East",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6201245,
+      "lon": -122.32104,
+      "distance": 189
+    },
+    {
+      "id": 2077272332,
+      "name": "Mirch Masala",
+      "address": "213 Broadway East",
+      "cuisines": [
+        "indian"
+      ],
+      "lat": 47.6202975,
+      "lon": -122.3210914,
+      "distance": 208
+    },
+    {
+      "id": 5680792525,
+      "name": "Taneda Sushi",
+      "address": "219 Broadway East",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6205327,
+      "lon": -122.321342,
+      "distance": 234
+    },
+    {
+      "id": 2735167746,
+      "name": "Tacos Chukis",
+      "address": "219 Broadway East",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6205379,
+      "lon": -122.3214782,
+      "distance": 236
+    },
+    {
+      "id": 6466869097,
+      "name": "Galbi Burger",
+      "address": "219 Broadway East",
+      "cuisines": [
+        "burger",
+        "korean"
+      ],
+      "lat": 47.6205781,
+      "lon": -122.3213415,
+      "distance": 239
+    },
+    {
+      "id": 2158750716,
+      "name": "Rondo",
+      "address": "224 Broadway East",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6207375,
+      "lon": -122.3206369,
+      "distance": 260
+    },
+    {
+      "id": 206048430,
+      "name": "E.A.T. Asian Tapas",
+      "address": "1621 East Olive Way",
+      "cuisines": [
+        "asian"
+      ],
+      "lat": 47.6193251,
+      "lon": -122.3245452,
+      "distance": 270
+    },
+    {
+      "id": 2939935703,
+      "name": "Paparepas",
+      "address": "1620 Broadway",
+      "cuisines": [
+        "venezuelan"
+      ],
+      "lat": 47.6159352,
+      "lon": -122.3206196,
+      "distance": 280
+    },
+    {
+      "id": 11215863311,
+      "name": "Ltd Edition Sushi",
+      "address": "1641 Nagle Place",
+      "cuisines": [
+        "japanese"
+      ],
+      "lat": 47.6159095,
+      "lon": -122.3202013,
+      "distance": 289
+    },
+    {
+      "id": 5152641325,
+      "name": "Morfire",
+      "address": "1806 12th Avenue",
+      "cuisines": [
+        "thai",
+        "hotpot"
+      ],
+      "lat": 47.6179302,
+      "lon": -122.316731,
+      "distance": 339
+    },
+    {
+      "id": 2158768565,
+      "name": "Dino's Tomato Pie",
+      "address": "1524 East Olive Way",
+      "cuisines": [
+        "pizza"
+      ],
+      "lat": 47.6183874,
+      "lon": -122.3259287,
+      "distance": 354
+    },
+    {
+      "id": 2158768509,
+      "name": "Yalla",
+      "address": "1510 East Olive Way",
+      "cuisines": [
+        "middle eastern"
+      ],
+      "lat": 47.6180814,
+      "lon": -122.3261573,
+      "distance": 373
+    },
+    {
+      "id": 3006168381,
+      "name": "Pelicana Chicken",
+      "address": "725 East Pine Street",
+      "cuisines": [
+        "korean",
+        "chicken"
+      ],
+      "lat": 47.6150836,
+      "lon": -122.3223619,
+      "distance": 381
+    },
+    {
+      "id": 206074441,
+      "name": "Birreria Jalisco",
+      "address": "324 Broadway East",
+      "cuisines": [
+        "mexican"
+      ],
+      "lat": 47.6218245,
+      "lon": -122.320498,
+      "distance": 381
+    },
+    {
+      "id": 11577973532,
+      "name": "Pinoyshki Bakery & Cafe",
+      "address": "715 East Pine Street",
+      "cuisines": [
+        "filipino",
+        "russian"
+      ],
+      "lat": 47.6150721,
+      "lon": -122.3226912,
+      "distance": 388
+    },
+    {
+      "id": 1563323408,
+      "name": "OddFellows Cafe",
+      "address": "1525 10th Avenue",
+      "cuisines": [
+        "american"
+      ],
+      "lat": 47.6149543,
+      "lon": -122.31965,
+      "distance": 402
+    }
+  ]
+}

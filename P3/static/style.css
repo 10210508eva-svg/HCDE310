@@ -61,7 +61,6 @@ body {
 }
 .pill {
   background: var(--field);
-  border: 1px solid var(--border);
   border-radius: 999px;
   padding: 4px 12px;
   font-size: 14px;
@@ -90,7 +89,7 @@ h2 { font-size: 20px; margin: 0 0 14px; display: flex; align-items: center; gap:
   align-items: center;
   gap: 6px;
   background: var(--card);
-  border: 1px solid var(--border);
+  box-shadow: 0 2px 10px rgba(42, 38, 35, 0.06);
   border-radius: 999px;
   padding: 6px 14px 6px 10px;
   margin-bottom: 10px;
@@ -126,7 +125,7 @@ h2 { font-size: 20px; margin: 0 0 14px; display: flex; align-items: center; gap:
 /* ---------- Cards and forms ---------- */
 .card {
   background: var(--card);
-  border: 1px solid var(--border);
+  box-shadow: 0 2px 12px rgba(42, 38, 35, 0.06);
   border-radius: var(--radius);
   padding: 20px;
   margin-bottom: 18px;
@@ -148,7 +147,7 @@ input::placeholder { color: #9A928A; }
 
 .input-icon { position: relative; }
 .input-icon svg { position: absolute; left: 16px; top: 15px; width: 22px; height: 22px; }
-.input-icon input { padding-left: 48px !important; margin-bottom: 0 !important; }
+.input-icon input, .input-icon select { padding-left: 48px !important; margin-bottom: 0 !important; }
 
 fieldset { border: 0; padding: 0; margin: 0 0 8px; }
 legend { font-weight: 600; margin-bottom: 10px; padding: 0; }
@@ -210,13 +209,12 @@ legend { font-weight: 600; margin-bottom: 10px; padding: 0; }
 .chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .chip span {
   display: inline-block;
-  border: 2px solid var(--border);
   background: var(--field);
   border-radius: 999px;
   padding: 8px 16px;
 }
 .chip small { color: var(--muted); margin-left: 4px; }
-.chip input:checked + span { background: var(--red); border-color: var(--red); color: #fff; }
+.chip input:checked + span { background: var(--red); color: #fff; }
 .chip input:checked + span small { color: #FBE4DE; }
 .chip input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 2px; }
 
@@ -261,13 +259,13 @@ legend { font-weight: 600; margin-bottom: 10px; padding: 0; }
   align-items: center;
   gap: 12px;
   background: var(--card);
-  border: 2px solid var(--border);
+  box-shadow: 0 2px 12px rgba(42, 38, 35, 0.06);
   border-radius: var(--radius);
   padding: 16px 18px;
 }
 .option-main { display: flex; flex-direction: column; gap: 2px; }
 .option-main strong { font-size: 18px; }
-.option input:checked + .option-box { border-color: var(--red); background: #FFF6F3; box-shadow: 0 0 0 2px var(--red) inset; }
+.option input:checked + .option-box { background: #FFF6F3; box-shadow: 0 0 0 2px var(--red) inset; }
 .option input:focus-visible + .option-box { outline: 3px solid var(--ink); outline-offset: 2px; }
 .votes { text-align: center; font-size: 22px; font-weight: 700; color: var(--red); line-height: 1; }
 .votes small { display: block; font-size: 12px; font-weight: 500; color: var(--muted); }

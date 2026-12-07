@@ -14,13 +14,14 @@
 import uuid
 from flask import Flask, render_template, request, redirect, jsonify
 
-from location import find_location
+from location import find_location, NEIGHBORHOODS
 from restaurant import find_nearby
-from storage import load_groups, save_groups
+from storage import load_groups, save_groups, load_saved_restaurants, save_restaurants
 from voting import (top_cuisines, pick_options, count_votes, find_winner,
                     cuisine_picks, ranked_options)
 
 app = Flask(__name__)
+app.jinja_env.globals["NEIGHBORHOODS"] = NEIGHBORHOODS   # every template can use the list
 
 COOKIE_DAYS = 2      # how long a phone remembers who you are in a group
 
@@ -43,15 +44,6 @@ def who_am_i(group, group_id):
     me = request.cookies.get(f"name_{group_id}")
     if me in member_names(group):
         return me
-    return None
-
-
-def saved_restaurants(groups, neighborhood):
-    """Looks for a group that already searched this neighborhood.
-    Returns its saved restaurants, or None if no group has searched it yet."""
-    for group in groups.values():
-        if group["neighborhood"] == neighborhood and len(group["restaurants"]) > 0:
-            return group["restaurants"]
     return None
 
 
@@ -88,26 +80,28 @@ def create():
                                group_name=group_name, neighborhood=neighborhood)
 
     # API 2: Overpass finds the restaurants near that location.
-    # If another group already searched this neighborhood, reuse those restaurants instead:
+    # If we already found this neighborhood's restaurants before, reuse them instead:
     # it's faster, and Overpass often says "too many requests" on PythonAnywhere.
-    groups = load_groups()
-    restaurants = saved_restaurants(groups, location["name"])
+    restaurants = load_saved_restaurants().get(neighborhood)
     if restaurants is None:
         restaurants = find_nearby(location["lat"], location["lon"])
+        if restaurants:                                  # found some: save them for next time
+            save_restaurants(neighborhood, restaurants)
     if restaurants is None:
         return render_template("home.html",
                                message="Couldn't load restaurants right now. Try again in a minute.",
                                group_name=group_name, neighborhood=neighborhood)
     if len(restaurants) == 0:
         return render_template("home.html",
-                               message=f"No restaurants found near {location['name']}. Try another neighborhood.",
+                               message=f"No restaurants found near {neighborhood}. Try another neighborhood.",
                                group_name=group_name, neighborhood=neighborhood)
 
     # Save the new group: load -> change -> save
     group_id = uuid.uuid4().hex[:6]           # a random 6-character share code, like "k7f2a9"
+    groups = load_groups()
     groups[group_id] = {
         "name": group_name,
-        "neighborhood": location["name"],     # the clean name, e.g. "University District"
+        "neighborhood": neighborhood,         # the name they picked from the dropdown, e.g. "Downtown"
         "lat": location["lat"],
         "lon": location["lon"],
         "status": "joining",                  # joining -> voting -> done

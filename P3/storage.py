@@ -28,3 +28,27 @@ def save_groups(groups):
     with open(temp_file, "w") as f:
         json.dump(groups, f, indent=2)
     os.replace(temp_file, GROUPS_FILE)
+
+
+# saved_restaurants.json: the restaurants we already found for each neighborhood,
+# e.g. {"Fremont": [ ...20 restaurants... ], "Ballard": [ ... ]}
+SAVED_FILE = os.path.join(os.path.dirname(__file__), "saved_restaurants.json")
+
+
+def load_saved_restaurants():
+    """Returns {neighborhood: restaurants}. Empty {} if the file doesn't exist yet or is broken."""
+    if not os.path.exists(SAVED_FILE):
+        return {}
+    try:
+        with open(SAVED_FILE) as f:
+            return json.load(f)
+    except json.JSONDecodeError:
+        return {}
+
+
+def save_restaurants(neighborhood, restaurants):
+    """Saves the restaurants for one neighborhood: load -> change -> save."""
+    saved = load_saved_restaurants()
+    saved[neighborhood] = restaurants
+    with open(SAVED_FILE, "w") as f:
+        json.dump(saved, f, indent=2)

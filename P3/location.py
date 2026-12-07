@@ -4,6 +4,18 @@ import requests
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 HEADERS = {"User-Agent": "Where2Eat HCDE310 (https://github.com/10210508eva-svg/HCDE310)"}
 
+# The neighborhoods in the dropdown on the home page.
+# We left out neighborhoods where check_neighborhoods.py found fewer than 5 restaurants
+# (Ballard, Green Lake, Magnolia...): Nominatim gives the middle of the neighborhood,
+# and there it's mostly houses (or the lake), so 500 m finds almost nothing.
+NEIGHBORHOODS = [
+    "Beacon Hill", "Belltown", "Capitol Hill", "Central District",
+    "Chinatown-International District", "Columbia City", "Downtown", "Eastlake",
+    "First Hill", "Fremont", "Greenwood", "Lake City", "Madison Park",
+    "Phinney Ridge", "Pioneer Square", "Queen Anne", "Ravenna", "Roosevelt",
+    "South Lake Union", "University District", "Wallingford", "West Seattle",
+]
+
 # Nicknames people use that Nominatim doesn't know
 NICKNAMES = {
     "udist": "University District",

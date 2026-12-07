@@ -3,7 +3,7 @@
 import app as where2eat
 import storage
 from location import clean_input
-from restaurant import clean_cuisines
+from restaurant import clean_cuisines, make_restaurants
 from voting import top_cuisines, pick_options, find_winner
 
 FAKE_LOCATION = {"name": "University District", "lat": 47.6613, "lon": -122.3132}
@@ -18,6 +18,7 @@ FAKE_RESTAURANTS = [
 def make_client(monkeypatch, tmp_path, restaurants=FAKE_RESTAURANTS, location=FAKE_LOCATION):
     """A pretend browser, with a temporary groups.json and fake API answers."""
     monkeypatch.setattr(storage, "GROUPS_FILE", str(tmp_path / "groups.json"))
+    monkeypatch.setattr(storage, "SAVED_FILE", str(tmp_path / "saved_restaurants.json"))
     monkeypatch.setattr(where2eat, "find_location", lambda neighborhood: location)
     monkeypatch.setattr(where2eat, "find_nearby", lambda lat, lon: restaurants)
     return where2eat.app.test_client()
@@ -66,6 +67,7 @@ def test_reuses_saved_restaurants_when_overpass_is_down(monkeypatch, tmp_path):
     assert len(groups) == 2
     for group in groups.values():
         assert len(group["restaurants"]) == 4               # both groups have the same 4 restaurants
+    assert len(storage.load_saved_restaurants()["University District"]) == 4   # saved for next time
 
 
 def test_no_restaurants_found(monkeypatch, tmp_path):
@@ -169,3 +171,14 @@ def test_top_cuisines_and_options():
 def test_cleaning_input_and_cuisines():
     assert clean_input("Udist, Seattle") == "University District"
     assert clean_cuisines("Thai;sushi;japanese;bubble_tea") == ["thai", "japanese", "bubble tea"]
+
+
+def test_make_restaurants_keeps_only_close_ones():
+    places = [
+        {"id": 1, "lat": 47.6614, "lon": -122.3132, "tags": {"name": "Close", "cuisine": "thai"}},
+        {"id": 2, "lat": 47.7000, "lon": -122.3132, "tags": {"name": "Far away", "cuisine": "thai"}},
+        {"id": 3, "lat": 47.6615, "lon": -122.3132, "tags": {"cuisine": "thai"}},          # no name
+    ]
+    restaurants = make_restaurants(places, 47.6613, -122.3132)
+    assert len(restaurants) == 1
+    assert restaurants[0]["name"] == "Close"
