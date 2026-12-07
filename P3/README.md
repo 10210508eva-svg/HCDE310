@@ -179,3 +179,6 @@ We planned the flow, the design and every decision ourselves, and most of the co
 1. **Let the group pick a main street or drop a pin on a map** instead of a neighborhood (from testing: a tester's search failed, and neighborhoods like Ballard find nothing from their middle point). This would bring back every neighborhood and put the search where the restaurants are.
 2. **Refresh the saved restaurants automatically**, for example a scheduled task that runs `check_neighborhoods.py` once a week, so new restaurants show up.
 3. **Show more about each option**, like opening hours, price or a link to the menu, so people can vote without opening another app. TODO: change this to something your testers asked for, if they asked for something.
+
+## Demo video
+<video src="demo.mp4" controls width="100%"></video>
