@@ -5,9 +5,12 @@ import requests
 HEADERS = {"User-Agent": "Where2Eat HCDE310 (https://github.com/10210508eva-svg/HCDE310)"}
 SERVERS = [
     "https://overpass-api.de/api/interpreter",
-    "https://overpass.kumi.systems/api/interpreter",      # backup copies of the same API
+    "https://lz4.overpass-api.de/api/interpreter",        # backup copies of the same API
+    "https://z.overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
     "https://overpass.private.coffee/api/interpreter",
 ]
+WAIT = 15           # seconds to wait for each server before trying the next one
 RADIUS = 500        # meters around the neighborhood
 KEEP = 20           # how many of the nearest restaurants we keep
 
@@ -31,7 +34,7 @@ def ask_overpass(query):
     """Sends the query to each server until one answers. Returns the JSON, or None if all fail."""
     for server in SERVERS:
         try:
-            r = requests.post(server, data={"data": query}, headers=HEADERS, timeout=60)
+            r = requests.post(server, data={"data": query}, headers=HEADERS, timeout=WAIT)
             if r.status_code == 200:
                 return r.json()
             print("Overpass error from", server, ":", r.status_code)
@@ -68,7 +71,7 @@ def find_nearby(lat, lon):
     """Takes a location. Returns a list of the 20 nearest restaurants (closest first),
     an empty list if there are none, or None if Overpass fails."""
     query = f"""
-    [out:json][timeout:50];
+    [out:json][timeout:15];
     (
       node["amenity"="restaurant"]["cuisine"](around:{RADIUS},{lat},{lon});
       way["amenity"="restaurant"]["cuisine"](around:{RADIUS},{lat},{lon});

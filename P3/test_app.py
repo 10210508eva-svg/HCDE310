@@ -56,6 +56,18 @@ def test_overpass_down_shows_message(monkeypatch, tmp_path):
     assert b"load restaurants right now" in page.data
 
 
+def test_reuses_saved_restaurants_when_overpass_is_down(monkeypatch, tmp_path):
+    client = make_client(monkeypatch, tmp_path)
+    new_group(client)                                        # 1st group: Overpass works, restaurants saved
+    monkeypatch.setattr(where2eat, "find_nearby", lambda lat, lon: None)   # now Overpass is down
+    page = client.post("/create", data={"group_name": "Second", "neighborhood": "University District"})
+    assert page.status_code == 302                           # still created (sent to the share page)
+    groups = storage.load_groups()
+    assert len(groups) == 2
+    for group in groups.values():
+        assert len(group["restaurants"]) == 4               # both groups have the same 4 restaurants
+
+
 def test_no_restaurants_found(monkeypatch, tmp_path):
     client = make_client(monkeypatch, tmp_path, restaurants=[])
     page = client.post("/create", data={"group_name": "Test", "neighborhood": "University District"})

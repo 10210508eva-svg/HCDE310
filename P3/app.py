@@ -46,6 +46,15 @@ def who_am_i(group, group_id):
     return None
 
 
+def saved_restaurants(groups, neighborhood):
+    """Looks for a group that already searched this neighborhood.
+    Returns its saved restaurants, or None if no group has searched it yet."""
+    for group in groups.values():
+        if group["neighborhood"] == neighborhood and len(group["restaurants"]) > 0:
+            return group["restaurants"]
+    return None
+
+
 def bad_link():
     return render_template("home.html", message="This group link isn't valid. Ask your friend for a new one."), 404
 
@@ -78,8 +87,13 @@ def create():
                                message=f"We couldn't find '{neighborhood}' in Seattle. Pick a neighborhood from the list.",
                                group_name=group_name, neighborhood=neighborhood)
 
-    # API 2: Overpass finds the restaurants near that location
-    restaurants = find_nearby(location["lat"], location["lon"])
+    # API 2: Overpass finds the restaurants near that location.
+    # If another group already searched this neighborhood, reuse those restaurants instead:
+    # it's faster, and Overpass often says "too many requests" on PythonAnywhere.
+    groups = load_groups()
+    restaurants = saved_restaurants(groups, location["name"])
+    if restaurants is None:
+        restaurants = find_nearby(location["lat"], location["lon"])
     if restaurants is None:
         return render_template("home.html",
                                message="Couldn't load restaurants right now. Try again in a minute.",
@@ -91,7 +105,6 @@ def create():
 
     # Save the new group: load -> change -> save
     group_id = uuid.uuid4().hex[:6]           # a random 6-character share code, like "k7f2a9"
-    groups = load_groups()
     groups[group_id] = {
         "name": group_name,
         "neighborhood": location["name"],     # the clean name, e.g. "University District"
