@@ -26,11 +26,11 @@ it in small pieces and explain each piece.
   says "Voting as Charlene" instead of asking.
 - **P3 version:** separate pages for each stage, "Join with a code", checks for
   duplicate names and long names, merging overlapping cuisine tags (sushi counts as japanese), a
-  safer `save_groups`, and 14 pytest tests.
+  safer `save_groups`, and 17 pytest tests.
 - **Fixes after testing:**
   - `location.py` now tells "the map search is down" apart from "we couldn't find it". Before, a
     blocked Nominatim looked like a spelling mistake.
-  - A real dropdown of 32 Seattle neighborhoods.
+  - A real dropdown of 22 Seattle neighborhoods.
   - `saved_restaurants.json` plus `check_neighborhoods.py`: we ask Overpass once for all of
     Seattle from our laptop, save the 20 closest restaurants for every neighborhood, and the app
     reuses them instead of asking Overpass again.
